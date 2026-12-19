@@ -5,6 +5,7 @@ import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
 import { modelChapter, type ModelChapter } from "@/components/kit/modelPose";
 import WatchProductPhoto from "@/components/kit/WatchProductPhoto";
+import GrainGradientBackground from "@/components/backgrounds/GrainGradientBackground";
 
 const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
 
@@ -85,6 +86,8 @@ const HeroWordmarkDial = ({
         className,
       )}
     >
+      <GrainGradientBackground />
+
       <motion.div
         initial={reduce ? false : { opacity: 0, scale: 1.5 }}
         animate={show({ opacity: 1, scale: 1 })}
