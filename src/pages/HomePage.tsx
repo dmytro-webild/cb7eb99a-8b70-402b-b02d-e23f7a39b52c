@@ -164,8 +164,8 @@ export default function HomePage() {
             },
             {
               label: "Phone",
-              value: "+1 (310) 492-5888",
-              href: "tel:+13104925888"
+              value: "+1 (805) 607-7765",
+              href: "tel:+18056077765"
             },
             {
               label: "Hours",
