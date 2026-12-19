@@ -1,5 +1,5 @@
 import HeroWordmarkDial from "@/components/sections/hero/HeroWordmarkDial";
-import ProductPartsLedger from "@/components/sections/product/ProductPartsLedger";
+import VehicleInventoryShowcase from "@/components/sections/inventory/VehicleInventoryShowcase";
 import AboutBigTypeStack from "@/components/sections/about/AboutBigTypeStack";
 import MetricsMechanicalHeart from "@/components/sections/metrics/MetricsMechanicalHeart";
 import TestimonialAxisCounter from "@/components/sections/testimonial/TestimonialAxisCounter";
@@ -22,10 +22,10 @@ export default function HomePage() {
           colorLabel="SELECTION"
           items={[
             {
-              name: "Supercars & Exotics"
+              name: "Executive Sedans"
             },
             {
-              name: "Executive Sedans"
+              name: "Supercars & Exotics"
             },
             {
               name: "Luxury SUVs"
@@ -38,65 +38,16 @@ export default function HomePage() {
           model="MULTI-CAR FLEET"
           introDelay={2.6}
           media="image"
-          productImageSrc="https://img.b2bpic.net/free-photo/young-couple-talking-sales-person-car-showroom_1303-15134.jpg"
+          productImageSrc="https://img.b2bpic.net/free-photo/front-view-black-sedan-sport-car-bridge_114579-4068.jpg"
           productImageAlt="Young couple talking to a sales person in a car showroom"
         />
       </div>
 
-      <div id="parts" data-webild-section="ProductPartsLedger" data-webild-section-id="ProductPartsLedger-1" data-section="parts">
-        <ProductPartsLedger
+      <div id="inventory" data-webild-section="VehicleInventoryShowcase" data-webild-section-id="VehicleInventoryShowcase-1" data-section="inventory">
+        <VehicleInventoryShowcase
           label="DEALER FLEET"
           title="INVENTORY"
-          items={[
-            {
-              title: "BMW Executive Sedan",
-              type: "Executive Sedan",
-              value: "In Stock • TwinPower Turbo"
-            },
-            {
-              title: "Mercedes-AMG GT Coupe",
-              type: "Performance Coupe",
-              value: "In Stock • V8 Biturbo"
-            },
-            {
-              title: "Porsche GT3 Coupe",
-              type: "Track Supercar",
-              value: "In Stock • Flat-6 Engine"
-            },
-            {
-              title: "Range Rover SV",
-              type: "Luxury SUV",
-              value: "In Stock • V8 Supercharged"
-            },
-            {
-              title: "Audi RS Sportback",
-              type: "Sport Performance",
-              value: "In Stock • Twin-Turbo V8"
-            },
-            {
-              title: "Bentley Continental GT",
-              type: "Grand Tourer",
-              value: "In Stock • W12 Edition"
-            },
-            {
-              title: "Aston Martin DB GT",
-              type: "Super GT",
-              value: "In Stock • Twin-Turbo V8"
-            },
-            {
-              title: "Porsche Cayenne Turbo",
-              type: "Performance SUV",
-              value: "In Stock • V8 Hybrid"
-            }
-          ]}
-          model={{
-            rx: -15,
-            ry: 380,
-            scale: 0.75
-          }}
-          media="image"
-          productImageSrc="https://img.b2bpic.net/free-photo/front-view-black-sedan-sport-car-bridge_114579-4068.jpg"
-          productImageAlt="Front view of a black sedan sport car on the bridge."
+          subtitle="Explore our curated multi-brand inventory of hand-selected luxury sedans, exotic supercars, high-performance SUVs, and grand tourers. Ready for immediate delivery nationwide."
         />
       </div>
 
@@ -125,7 +76,7 @@ export default function HomePage() {
           }}
           media="image"
           productImageSrc="https://img.b2bpic.net/free-photo/medium-shot-two-women-looking-clipboard_23-2148266131.jpg"
-          productImageAlt="Medium shot of two women looking at a clipboard"
+          productImageAlt="Sales team reviewing vehicle inventory specs"
         />
       </div>
 
@@ -147,28 +98,6 @@ export default function HomePage() {
           counterTo={500}
           counterSuffix="+"
           tone="dark"
-          model={[
-            {
-              ry: 342,
-              rx: -36,
-              radius: 6,
-              scale: 0.65,
-              explode: 0,
-              sm: {
-                y: -0.4
-              }
-            },
-            {
-              ry: 360,
-              rx: -54,
-              radius: 6,
-              scale: 0.65,
-              explode: 0,
-              sm: {
-                y: -0.4
-              }
-            }
-          ]}
           media="image"
           productImageSrc="https://img.b2bpic.net/free-photo/headlight-lamp-car_1339-3043.jpg"
           productImageAlt="Headlight lamp car"
@@ -199,15 +128,6 @@ export default function HomePage() {
               role: "Luxury Car Owner"
             }
           ]}
-          model={{
-            ry: 380,
-            rx: -15,
-            radius: 7,
-            scale: 0.75,
-            sm: {
-              radius: 9
-            }
-          }}
           media="image"
         />
       </div>
@@ -233,16 +153,6 @@ export default function HomePage() {
               answer: "Yes, we arrange enclosed, fully insured door-to-door vehicle transport anywhere across the United States."
             }
           ]}
-          model={{
-            rx: -15,
-            ry: 370,
-            radius: 10,
-            scale: 0.8,
-            sm: {
-              radius: 10,
-              scale: 0.95
-            }
-          }}
           media="image"
         />
       </div>
@@ -250,12 +160,6 @@ export default function HomePage() {
       <div id="contact" data-webild-section="ContactAnchorDetails" data-webild-section-id="ContactAnchorDetails-1" data-section="contact">
         <ContactAnchorDetails
           title="Contact Us"
-          model={{
-            rx: -15,
-            ry: 380,
-            radius: 6,
-            scale: 0.77
-          }}
           media="image"
           details={[
             {

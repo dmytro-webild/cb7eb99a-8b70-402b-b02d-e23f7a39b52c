@@ -109,7 +109,7 @@ export default function Bmw740({ color = "rgb(32, 40, 52)" }: Bmw740Props) {
         {/* Round BMW Hood Badge */}
         <mesh name="bmw-badge" geometry={g.cylinder} material={f.chrome} position={[2.46, 0.91, 0]} rotation-z={-0.3} scale={[0.045, 0.008, 0.045]} />
 
-        {/* 2025 BMW Split Headlight Design */}
+        {/* BMW Split Headlight Design */}
         {[1, -1].map((side) => (
           <group key={side}>
             {/* Upper Crystal DRL Light Strip */}
@@ -148,7 +148,7 @@ export default function Bmw740({ color = "rgb(32, 40, 52)" }: Bmw740Props) {
         <mesh name="rear-diffuser" geometry={g.box} material={f.trim} position={[-2.54, 0.32, 0]} scale={[0.12, 0.10, WIDTH - 0.4]} />
       </group>
 
-      {/* 2025 Luxury Multi-Spoke Alloy Wheels (10 Spokes) */}
+      {/* Luxury Multi-Spoke Alloy Wheels (10 Spokes) */}
       <Wheels wheelbase={WHEEL_X * 2} track={TRACK} radius={WHEEL_R} spokes={10} finishes={f} />
     </group>
   );
