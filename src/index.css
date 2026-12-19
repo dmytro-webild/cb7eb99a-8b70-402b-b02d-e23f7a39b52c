@@ -10,15 +10,15 @@
 /* webild:theme-ai */
 :root {
   --backdrop-strength: 0.4;
-  --primary-cta: #e3cfe6;
-  --primary-cta-text: #1a0f1d;
-  --secondary-cta: #2c1c33;
-  --secondary-cta-text: #ece3ee;
-  --background-accent: #c9a0d2;
+  --primary-cta: #e2efee;
+  --primary-cta-text: #0b1c1f;
+  --secondary-cta: #163034;
+  --secondary-cta-text: #e2efee;
+  --background-accent: #6fbcb6;
 
-  --background: #1a0f1d;
-  --foreground: #ece3ee;
-  --card: #24162a;
+  --background: #0b1c1f;
+  --foreground: #e2efee;
+  --card: #112629;
   --card-foreground: var(--foreground);
   --popover: var(--card);
   --popover-foreground: var(--foreground);
@@ -26,25 +26,25 @@
   --primary-foreground: var(--primary-cta-text);
   --secondary: var(--secondary-cta);
   --secondary-foreground: var(--secondary-cta-text);
-  --muted: #24162a;
-  --muted-foreground: #ae9eb3;
+  --muted: #112629;
+  --muted-foreground: #9db8b6;
   --accent: var(--background-accent);
-  --accent-foreground: #1a0f1d;
-  --deep: #ecdff0;
-  --deep-foreground: #1a0f1d;
+  --accent-foreground: #0b1c1f;
+  --deep: #d6e9e7;
+  --deep-foreground: #0b1c1f;
   --destructive: #b3261e;
   --destructive-foreground: #ffffff;
-  --border: #3a2842;
-  --input: #3a2842;
+  --border: #21403f;
+  --input: #21403f;
   --ring: var(--primary-cta);
-  --tint-1: #a593aa;
-  --tint-2: #76627c;
-  --tint-3: #46344d;
-  --backdrop-shade: 220 190 230;
+  --tint-1: #8fb0ad;
+  --tint-2: #5f817f;
+  --tint-3: #35514f;
+  --backdrop-shade: 150 215 210;
   --backdrop-light:
     radial-gradient(ellipse 55% 95% at 100% 0%, rgb(var(--backdrop-shade) / calc(0.3 * var(--backdrop-strength, 1))) 0%, rgb(var(--backdrop-shade) / calc(0.08 * var(--backdrop-strength, 1))) 60%, transparent 100%),
     linear-gradient(125deg, transparent 8%, rgb(var(--backdrop-shade) / calc(0.14 * var(--backdrop-strength, 1))) 28%, transparent 48%);
-  --backdrop-deep-shade: 26 15 29;
+  --backdrop-deep-shade: 11 40 42;
   --backdrop-deep:
     radial-gradient(ellipse 55% 95% at 100% 0%, rgb(var(--backdrop-deep-shade) / 0.12) 0%, rgb(var(--backdrop-deep-shade) / 0.03) 60%, transparent 100%),
     linear-gradient(125deg, transparent 8%, rgb(var(--backdrop-deep-shade) / 0.06) 28%, transparent 48%);
