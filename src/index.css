@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Fraunces:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Fraunces:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap");
 @import "tailwindcss";
 @import "./styles/animations.css";
 @import "./styles/masks.css";
@@ -10,15 +10,15 @@
 /* webild:theme-ai */
 :root {
   --backdrop-strength: 0.4;
-  --primary-cta: #2b1f05;
-  --primary-cta-text: #f9f2e2;
-  --secondary-cta: #e6d8b8;
-  --secondary-cta-text: #2b1f05;
-  --background-accent: #8a5d00;
+  --primary-cta: #2a1c13;
+  --primary-cta-text: #f8f3ea;
+  --secondary-cta: #e5dccd;
+  --secondary-cta-text: #2a1c13;
+  --background-accent: #8a5a34;
 
-  --background: #f5ecd6;
-  --foreground: #2b1f05;
-  --card: #ede1c6;
+  --background: #f3ede3;
+  --foreground: #2a1c13;
+  --card: #ebe3d6;
   --card-foreground: var(--foreground);
   --popover: var(--card);
   --popover-foreground: var(--foreground);
@@ -26,33 +26,33 @@
   --primary-foreground: var(--primary-cta-text);
   --secondary: var(--secondary-cta);
   --secondary-foreground: var(--secondary-cta-text);
-  --muted: #ede1c6;
-  --muted-foreground: #6b5a30;
+  --muted: #ebe3d6;
+  --muted-foreground: #6b5746;
   --accent: var(--background-accent);
   --accent-foreground: #ffffff;
-  --deep: #3a2a06;
-  --deep-foreground: #f5ecd6;
+  --deep: #2a1c13;
+  --deep-foreground: #f3ede3;
   --destructive: #b3261e;
   --destructive-foreground: #ffffff;
-  --border: #d9c79e;
-  --input: #d9c79e;
+  --border: #d6c9b6;
+  --input: #d6c9b6;
   --ring: var(--primary-cta);
-  --tint-1: #9a8a5e;
-  --tint-2: #b8aa82;
-  --tint-3: #d6caa8;
-  --backdrop-shade: 110 75 0;
+  --tint-1: #8c7a68;
+  --tint-2: #ad9e8c;
+  --tint-3: #cdc2b1;
+  --backdrop-shade: 70 40 15;
   --backdrop-light:
     radial-gradient(ellipse 55% 95% at 100% 0%, rgb(var(--backdrop-shade) / calc(0.3 * var(--backdrop-strength, 1))) 0%, rgb(var(--backdrop-shade) / calc(0.08 * var(--backdrop-strength, 1))) 60%, transparent 100%),
     linear-gradient(125deg, transparent 8%, rgb(var(--backdrop-shade) / calc(0.14 * var(--backdrop-strength, 1))) 28%, transparent 48%);
-  --backdrop-deep-shade: 255 240 200;
+  --backdrop-deep-shade: 255 245 230;
   --backdrop-deep:
     radial-gradient(ellipse 55% 95% at 100% 0%, rgb(var(--backdrop-deep-shade) / 0.12) 0%, rgb(var(--backdrop-deep-shade) / 0.03) 60%, transparent 100%),
     linear-gradient(125deg, transparent 8%, rgb(var(--backdrop-deep-shade) / 0.06) 28%, transparent 48%);
 
-  --font-heading: "Fraunces", "Helvetica Neue", Helvetica, Arial, sans-serif;
-  --font-body: "Manrope", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-heading: "Playfair Display", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-body: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
   --font-label: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
-  --heading-weight: 300;
+  --heading-weight: 400;
   --heading-tracking: 0.01em;
   --heading-leading: 0.82;
   --mask-pad-t: 0.15em;
@@ -136,14 +136,14 @@
     margin: 0;
     background: var(--backdrop-light) fixed, var(--background);
     color: var(--foreground);
-    font-family: "Manrope", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-family: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
     font-weight: 400;
     letter-spacing: 0;
     min-height: 100vh;
   }
 
   h1, h2, h3, h4, h5, h6 {
-    font-family: "Fraunces", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-family: "Playfair Display", "Helvetica Neue", Helvetica, Arial, sans-serif;
     font-weight: var(--heading-weight);
     letter-spacing: var(--heading-tracking);
     line-height: var(--heading-leading);
