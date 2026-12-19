@@ -28,7 +28,7 @@ export default function Layout() {
               links: [
                 {
                   text: "Exotic Collection",
-                  href: "#parts"
+                  href: "#inventory"
                 },
                 {
                   text: "Featured Models",
