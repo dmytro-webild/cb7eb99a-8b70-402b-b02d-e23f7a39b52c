@@ -33,7 +33,7 @@ const ContactAnchorDetails = ({
   title = "Get in Touch",
   script,
   details = [
-    { label: "Address", value: "12 Rue de la Paix, 75002 Paris" },
+    { label: "Address", value: "14545 Friar St, suite 215, Van Nuys CA 91411" },
     { label: "Email", value: "hello@studio.com", href: "mailto:hello@studio.com" },
     { label: "Phone", value: "+33 1 23 45 67 89", href: "tel:+33123456789" },
     { label: "Hours", value: "Mon to Sat, 10:00 to 19:00" },

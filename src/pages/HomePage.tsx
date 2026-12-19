@@ -154,8 +154,8 @@ export default function HomePage() {
           media="image"
           details={[
             {
-              label: "Showroom",
-              value: "9500 Wilshire Blvd, Beverly Hills"
+              label: "Address",
+              value: "14545 Friar St, suite 215, Van Nuys CA 91411"
             },
             {
               label: "Email",
