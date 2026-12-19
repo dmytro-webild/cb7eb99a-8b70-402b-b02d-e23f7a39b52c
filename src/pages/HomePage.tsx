@@ -17,67 +17,76 @@ export default function HomePage() {
 
       <div id="hero" data-webild-section="HeroWordmarkDial" data-webild-section-id="HeroWordmarkDial-1" data-section="hero">
         <HeroWordmarkDial
-          title="BMW 740"
+          title="NART AUTO"
           modelPose={{}}
-          colorLabel="Finish"
+          colorLabel="SELECTION"
           items={[
             {
-              name: "Oxide Grey Metallic"
+              name: "Supercars & Exotics"
+            },
+            {
+              name: "Executive Sedans"
+            },
+            {
+              name: "Luxury SUVs"
+            },
+            {
+              name: "Grand Tourers"
             }
           ]}
-          modelLabel="Series"
-          model="2025 MODEL"
+          modelLabel="DEALERSHIP"
+          model="MULTI-CAR FLEET"
           introDelay={2.6}
           media="image"
-          productImageSrc="https://img.b2bpic.net/free-photo/young-man-sitting-car-car-showroom_1303-15130.jpg"
-          productImageAlt="Young man sitting in car in a car showroom"
+          productImageSrc="photo://luxury car showroom filled with high end sports cars and sedans"
+          productImageAlt="Modern luxury car dealership showroom with premium sports cars and sedans"
         />
       </div>
 
       <div id="parts" data-webild-section="ProductPartsLedger" data-webild-section-id="ProductPartsLedger-1" data-section="parts">
         <ProductPartsLedger
-          label="2025 Specs"
-          title="740i SEDAN"
+          label="DEALER FLEET"
+          title="INVENTORY"
           items={[
             {
-              title: "Engine",
-              type: "Powertrain",
-              value: "TwinPower Turbo Inline-6"
+              title: "BMW Executive Sedan",
+              type: "Executive Sedan",
+              value: "In Stock • TwinPower Turbo"
             },
             {
-              title: "Gearbox",
-              type: "Drivetrain",
-              value: "Sport Automatic"
+              title: "Mercedes-AMG GT Coupe",
+              type: "Performance Coupe",
+              value: "In Stock • V8 Biturbo"
             },
             {
-              title: "Interior",
-              type: "Cabin",
-              value: "Merino Leather"
+              title: "Porsche GT3 Coupe",
+              type: "Track Supercar",
+              value: "In Stock • Flat-6 Engine"
             },
             {
-              title: "Wheels",
-              type: "Exterior",
-              value: "M Alloy Wheels"
+              title: "Range Rover SV",
+              type: "Luxury SUV",
+              value: "In Stock • V8 Supercharged"
             },
             {
-              title: "Display",
-              type: "Tech",
-              value: "Curved Screen"
+              title: "Audi RS Sportback",
+              type: "Sport Performance",
+              value: "In Stock • Twin-Turbo V8"
             },
             {
-              title: "Audio",
-              type: "Cabin",
-              value: "Bowers & Wilkins"
+              title: "Bentley Continental GT",
+              type: "Grand Tourer",
+              value: "In Stock • W12 Edition"
             },
             {
-              title: "Suspension",
-              type: "Chassis",
-              value: "Adaptive Air"
+              title: "Aston Martin DB GT",
+              type: "Super GT",
+              value: "In Stock • Twin-Turbo V8"
             },
             {
-              title: "Drivetrain",
-              type: "Performance",
-              value: "xDrive All-Wheel"
+              title: "Porsche Cayenne Turbo",
+              type: "Performance SUV",
+              value: "In Stock • V8 Hybrid"
             }
           ]}
           model={{
@@ -86,28 +95,28 @@ export default function HomePage() {
             scale: 0.75
           }}
           media="image"
-          productImageSrc="https://img.b2bpic.net/free-photo/white-car-garage_417767-505.jpg"
-          productImageAlt="White car in the garage"
+          productImageSrc="photo://multiple luxury sports cars lined up inside a clean modern showroom"
+          productImageAlt="Multiple luxury cars lined up inside a clean modern dealership"
         />
       </div>
 
       <div id="editions" data-webild-section="AboutBigTypeStack" data-webild-section-id="AboutBigTypeStack-1" data-section="editions">
         <AboutBigTypeStack
-          title="LUXURY"
+          title="DEALERSHIP"
           lines={[
-            "pure",
+            "multi-car",
+            "curated",
             "luxury",
-            "driving",
-            "proven"
+            "showroom"
           ]}
           items={[
             {
-              title: "Concierge Sales",
-              description: "Personalized vehicle finding services tailored to your exact taste, sourcing rare luxury automobiles nationwide with white-glove service."
+              title: "Multi-Brand Luxury Fleet",
+              description: "Explore an exceptional inventory of top luxury and exotic brands including BMW, Mercedes-Benz, Porsche, Range Rover, Bentley, and Aston Martin."
             },
             {
-              title: "Pristine Standards",
-              description: "Rigorous multi-point vehicle inspection process ensuring every supercar and luxury car meets our uncompromising standards before delivery."
+              title: "White-Glove Concierge Sales",
+              description: "Comprehensive multi-point inspections, nationwide enclosed transport, competitive financing, and bespoke vehicle sourcing for discerning buyers."
             }
           ]}
           model={{
@@ -115,28 +124,28 @@ export default function HomePage() {
             ry: 396
           }}
           media="image"
-          productImageSrc="https://img.b2bpic.net/free-photo/car-is-driving-road-night-forest_169016-28483.jpg"
-          productImageAlt="The car is driving on the road at night in the forest"
+          productImageSrc="photo://wide angle view of luxury car dealership showroom floor"
+          productImageAlt="Inside a premier multi-car luxury dealership showroom"
         />
       </div>
 
       <div id="metrics" data-webild-section="MetricsMechanicalHeart" data-webild-section-id="MetricsMechanicalHeart-1" data-section="metrics" data-scene>
         <MetricsMechanicalHeart
-          titleMuted="Market"
-          title="Excellence"
+          titleMuted="FLEET"
+          title="EXCELLENCE"
           items={[
             {
-              label: "Vehicles Sold",
-              value: "Over 500 luxury vehicles delivered nationwide with complete multi-point inspection."
+              label: "Multi-Brand Selection",
+              value: "Premium luxury sedans, sports cars, and SUVs in stock for immediate delivery."
             },
             {
-              label: "5-Star Reviews",
-              value: "More than 150 verified five-star reviews from satisfied car buyers."
+              label: "Nationwide Transport",
+              value: "Enclosed and fully insured vehicle transport right to your door."
             }
           ]}
-          counterFrom={50}
-          counterTo={99}
-          counterSuffix="%"
+          counterFrom={80}
+          counterTo={500}
+          counterSuffix="+"
           tone="dark"
           model={[
             {
@@ -161,8 +170,8 @@ export default function HomePage() {
             }
           ]}
           media="image"
-          productImageSrc="https://img.b2bpic.net/free-photo/woman-driving-car-touchscreen-map-display-modern-vehicle-interior_169016-68740.jpg"
-          productImageAlt="Woman driving car touchscreen map display modern vehicle interior"
+          productImageSrc="photo://rows of high end luxury sports cars parked in a dealership showroom"
+          productImageAlt="Rows of luxury multi-brand cars inside modern showroom"
         />
       </div>
 
@@ -170,22 +179,22 @@ export default function HomePage() {
         <TestimonialAxisCounter
           items={[
             {
-              quote: "The buying process at NART Auto Sales was seamless. A truly professional dealership.",
+              quote: "NART Auto Sales had an incredible selection of multi-brand luxury vehicles. I found my dream Porsche GT Coupe and the purchase was effortless.",
               name: "Jonathan Miller",
-              role: "Automotive Enthusiast"
+              role: "Supercar Enthusiast"
             },
             {
-              quote: "Nationwide delivery was flawless. My luxury sedan arrived in pristine condition.",
+              quote: "Buying remotely from their multi-car showroom was seamless. Delivered right to my driveway in enclosed transport.",
               name: "Tyler Foster",
               role: "Verified Buyer"
             },
             {
-              quote: "The multi-point inspection gave me complete peace of mind. Outstanding service.",
+              quote: "The multi-point inspection and transparent pricing make NART the premier dealership for exotic and executive cars.",
               name: "Grace Shaw",
               role: "Collector"
             },
             {
-              quote: "Concierge car sales at its absolute finest. Transparent, smooth, and refined.",
+              quote: "Phenomenal customer experience. Their showroom inventory has the finest specs across top luxury brands.",
               name: "Jacob Fletcher",
               role: "Luxury Car Owner"
             }
@@ -205,23 +214,23 @@ export default function HomePage() {
 
       <div id="faq" data-webild-section="FaqTrackedRows" data-webild-section-id="FaqTrackedRows-1" data-section="faq">
         <FaqTrackedRows
-          title="Sales FAQ"
+          title="DEALERSHIP FAQ"
           items={[
             {
-              question: "Can I finance my vehicle?",
-              answer: "Yes, we work with several preferred lenders to offer competitive financing."
+              question: "What car brands do you offer in your inventory?",
+              answer: "We curate a multi-brand selection of premier vehicles including BMW, Mercedes-AMG, Porsche, Land Rover, Audi, Bentley, and Aston Martin."
             },
             {
-              question: "Do you offer nationwide transport?",
-              answer: "Yes, we ship nationwide via enclosed, insured transport services."
+              question: "Do you offer vehicle financing and trade-ins?",
+              answer: "Yes, we work with top-tier lenders to provide flexible financing options and offer competitive trade-in valuations for your vehicle."
             },
             {
-              question: "Are your vehicles inspected?",
-              answer: "Every vehicle undergoes an exhaustive multi-point inspection before listing."
+              question: "Can you source a specific vehicle model or specification?",
+              answer: "Our concierge team specializes in sourcing rare, limited-edition, and custom-spec luxury automobiles nationwide."
             },
             {
-              question: "Can I schedule a test drive?",
-              answer: "Absolutely. Please contact our concierge team to schedule your private viewing."
+              question: "Do you provide nationwide delivery?",
+              answer: "Yes, we arrange enclosed, fully insured door-to-door vehicle transport anywhere across the United States."
             }
           ]}
           model={{
@@ -242,8 +251,8 @@ export default function HomePage() {
         <ContactAnchorDetails
           title="Contact Us"
           model={{
-            ry: 380,
             rx: -15,
+            ry: 380,
             radius: 6,
             scale: 0.77
           }}
@@ -270,7 +279,7 @@ export default function HomePage() {
           ]}
           nameLabel="Full Name"
           emailLabel="Email Address"
-          messageLabel="Vehicle Inquiry"
+          messageLabel="Vehicle & Inventory Inquiry"
           submitText="Send Inquiry"
           successText="Thank you. Our luxury advisor will contact you shortly."
           sendingText="Sending..."
