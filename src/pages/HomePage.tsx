@@ -38,8 +38,8 @@ export default function HomePage() {
           model="MULTI-CAR FLEET"
           introDelay={2.6}
           media="image"
-          productImageSrc="photo://luxury car showroom filled with high end sports cars and sedans"
-          productImageAlt="Modern luxury car dealership showroom with premium sports cars and sedans"
+          productImageSrc="https://img.b2bpic.net/free-photo/young-couple-talking-sales-person-car-showroom_1303-15134.jpg"
+          productImageAlt="Young couple talking to a sales person in a car showroom"
         />
       </div>
 
@@ -95,8 +95,8 @@ export default function HomePage() {
             scale: 0.75
           }}
           media="image"
-          productImageSrc="photo://multiple luxury sports cars lined up inside a clean modern showroom"
-          productImageAlt="Multiple luxury cars lined up inside a clean modern dealership"
+          productImageSrc="https://img.b2bpic.net/free-photo/front-view-black-sedan-sport-car-bridge_114579-4068.jpg"
+          productImageAlt="Front view of a black sedan sport car on the bridge."
         />
       </div>
 
@@ -124,8 +124,8 @@ export default function HomePage() {
             ry: 396
           }}
           media="image"
-          productImageSrc="photo://wide angle view of luxury car dealership showroom floor"
-          productImageAlt="Inside a premier multi-car luxury dealership showroom"
+          productImageSrc="https://img.b2bpic.net/free-photo/medium-shot-two-women-looking-clipboard_23-2148266131.jpg"
+          productImageAlt="Medium shot of two women looking at a clipboard"
         />
       </div>
 
@@ -170,8 +170,8 @@ export default function HomePage() {
             }
           ]}
           media="image"
-          productImageSrc="photo://rows of high end luxury sports cars parked in a dealership showroom"
-          productImageAlt="Rows of luxury multi-brand cars inside modern showroom"
+          productImageSrc="https://img.b2bpic.net/free-photo/headlight-lamp-car_1339-3043.jpg"
+          productImageAlt="Headlight lamp car"
         />
       </div>
 
