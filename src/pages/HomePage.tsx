@@ -94,9 +94,8 @@ export default function HomePage() {
           counterTo={500}
           counterSuffix="+"
           tone="dark"
-          media="image"
-          productImageSrc="https://img.b2bpic.net/free-photo/headlight-lamp-car_1339-3043.jpg"
-          productImageAlt="Headlight lamp car"
+          media="3d"
+          modelSrc="https://storage.googleapis.com/webild/default/models/supercar/model.a5a995cd30bf.glb"
         />
       </div>
 

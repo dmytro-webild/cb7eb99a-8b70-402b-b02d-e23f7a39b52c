@@ -1,10 +1,11 @@
-import { useRef } from "react";
+import { useRef, type ReactNode } from "react";
 import { motion, useReducedMotion, useScroll, useTransform } from "motion/react";
 import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
 import { useKitMotion } from "@/components/kit/kitMotion";
 import { modelChapter, type ModelChapter } from "@/components/kit/modelPose";
 import WatchProductPhoto from "@/components/kit/WatchProductPhoto";
+import FloatingModelScene from "@/components/kit/FloatingModelScene";
 
 const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
 
@@ -21,9 +22,12 @@ type MetricsMechanicalHeartProps = {
   counterSuffix?: string;
   ariaLabel?: string;
   model?: ModelChapter;
-  media?: "model" | "image";
+  media?: "model" | "image" | "3d";
   productImageSrc?: string;
   productImageAlt?: string;
+  modelSrc?: string;
+  codeModel?: ReactNode;
+  scale?: number;
   tone?: "light" | "dark";
   className?: string;
 };
@@ -44,9 +48,12 @@ const MetricsMechanicalHeart = ({
   counterSuffix = "′",
   ariaLabel,
   model,
-  media = "model",
+  media = "3d",
   productImageSrc = "https://images.pexels.com/photos/8327877/pexels-photo-8327877.jpeg?auto=compress&w=1200",
   productImageAlt = "Open watch movement held between a watchmaker's fingers",
+  modelSrc = "https://storage.googleapis.com/webild/default/models/supercar/model.a5a995cd30bf.glb",
+  codeModel,
+  scale = 1.2,
   tone = "light",
   className,
 }: MetricsMechanicalHeartProps) => {
@@ -54,6 +61,7 @@ const MetricsMechanicalHeart = ({
   const reduce = useReducedMotion();
   const kit = useKitMotion();
   const { scrollYProgress } = useScroll({ target: sectionRef, offset: ["start end", "end start"] });
+  const spinVal = useTransform(scrollYProgress, [0, 1], [-0.4, 0.4]);
   const counter = useTransform(scrollYProgress, (value) => {
     const t = Math.min(1, Math.max(0, (value - 0.2) / 0.6));
     return `${Math.round(counterFrom + (counterTo - counterFrom) * t)}${counterSuffix}`;
@@ -86,9 +94,11 @@ const MetricsMechanicalHeart = ({
     </div>
   );
 
+  const showModel = media === "model" || media === "3d" || Boolean(modelSrc) || Boolean(codeModel);
+
   return (
-    <section ref={sectionRef} data-scene aria-label={ariaLabel ?? [titleMuted, title].filter(Boolean).join(" ")}{...modelChapter(media === "model" ? model : undefined)} data-tone={tone === "dark" ? "deep" : undefined} className={cn(media === "model" ? "relative h-svh min-h-[37.5rem] overflow-x-clip text-foreground" : "relative overflow-x-clip py-[var(--section-space)] text-foreground", tone === "dark" && "bg-deep [--foreground:var(--deep-foreground)] [background-attachment:fixed] [background-image:var(--backdrop-deep)]", className)}>
-      {tone === "dark" && media === "model" && (
+    <section ref={sectionRef} data-scene aria-label={ariaLabel ?? [titleMuted, title].filter(Boolean).join(" ")}{...modelChapter(model)} data-tone={tone === "dark" ? "deep" : undefined} className={cn("relative overflow-x-clip py-[var(--section-space)] text-foreground", tone === "dark" && "bg-deep [--foreground:var(--deep-foreground)] [background-attachment:fixed] [background-image:var(--backdrop-deep)]", className)}>
+      {tone === "dark" && (
         <div aria-hidden="true" className="pointer-events-none absolute inset-0">
           <div className="absolute inset-y-0 left-1/2 w-px bg-foreground/10" />
           <div className="absolute left-0 top-1/2 h-px w-full bg-foreground/10" />
@@ -101,38 +111,54 @@ const MetricsMechanicalHeart = ({
           {ghost}
         </p>
       )}
-      {media === "model" ? (
-        <div className="relative h-full overflow-hidden">
-          <div className="relative mx-auto flex h-full w-[var(--container)] items-start pt-[5rem] lg:w-[var(--container)] lg:items-center 2xl:w-[64vw] lg:pt-0">
-            {copy}
+      <div className="relative mx-auto grid w-[var(--container)] gap-[clamp(2.5rem,8vw,5rem)] lg:grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)] lg:items-center lg:gap-[clamp(2rem,3vw,3.5rem)] 2xl:w-[64vw]">
+        {copy}
+        {showModel ? (
+          <div className="relative mx-auto aspect-[4/3] w-full max-w-[26rem] h-[22rem] lg:h-[min(65svh,34rem)] lg:w-[28rem] rounded-none overflow-hidden flex items-center justify-center">
+            {codeModel ? (
+              <FloatingModelScene
+                model={codeModel}
+                progress={scrollYProgress}
+                spin={spinVal}
+                started={true}
+                active={true}
+                reduce={Boolean(reduce)}
+                scale={scale}
+                shadow={true}
+                reflect={true}
+                env="studio"
+              />
+            ) : (
+              <FloatingModelScene
+                src={modelSrc || "https://storage.googleapis.com/webild/default/models/supercar/model.a5a995cd30bf.glb"}
+                progress={scrollYProgress}
+                spin={spinVal}
+                started={true}
+                active={true}
+                reduce={Boolean(reduce)}
+                scale={scale}
+                shadow={true}
+                reflect={true}
+                env="studio"
+              />
+            )}
           </div>
-          <p className="sr-only">{`${counterTo}${counterSuffix}`}</p>
-          <motion.p
-            {...fade(0.3)}
-            aria-hidden="true"
-            className="absolute bottom-[clamp(1.375rem,1.94vw,1.75rem)] right-[clamp(0.75rem,1.39vw,1.25rem)] whitespace-nowrap text-[length:clamp(3.75rem,13.19vw,12rem)] leading-none text-foreground/80 [font-family:var(--font-heading)] [font-variant-numeric:tabular-nums] [font-weight:200]"
-          >
-            {counter}
-          </motion.p>
-        </div>
-      ) : (
-        <div className="relative mx-auto grid w-[var(--container)] gap-[clamp(2.5rem,8vw,5rem)] lg:grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)] lg:items-center lg:gap-[clamp(2rem,3vw,3.5rem)] 2xl:w-[64vw]">
-          {copy}
+        ) : (
           <WatchProductPhoto
             imageSrc={productImageSrc}
             imageAlt={productImageAlt}
             className="mx-auto aspect-[3/4] w-full max-w-[22rem] rounded-none lg:h-[min(72svh,44rem)] lg:w-auto lg:max-w-none"
           />
-          <p className="sr-only">{`${counterTo}${counterSuffix}`}</p>
-          <motion.p
-            {...fade(0.3)}
-            aria-hidden="true"
-            className="justify-self-end whitespace-nowrap lg:self-end text-[length:clamp(3.75rem,13.19vw,12rem)] leading-none text-foreground/80 [font-family:var(--font-heading)] [font-variant-numeric:tabular-nums] [font-weight:200]"
-          >
-            {counter}
-          </motion.p>
-        </div>
-      )}
+        )}
+        <p className="sr-only">{`${counterTo}${counterSuffix}`}</p>
+        <motion.p
+          {...fade(0.3)}
+          aria-hidden="true"
+          className="justify-self-end whitespace-nowrap lg:self-end text-[length:clamp(3.75rem,13.19vw,12rem)] leading-none text-foreground/80 [font-family:var(--font-heading)] [font-variant-numeric:tabular-nums] [font-weight:200]"
+        >
+          {counter}
+        </motion.p>
+      </div>
     </section>
   );
 };
