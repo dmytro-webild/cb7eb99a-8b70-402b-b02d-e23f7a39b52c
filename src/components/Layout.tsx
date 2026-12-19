@@ -24,18 +24,18 @@ export default function Layout() {
           fit
           columns={[
             {
-              title: "Dealer Fleet",
+              title: "Car Sales & History",
               links: [
                 {
-                  text: "Fleet Lineup",
-                  href: "#inventory"
+                  text: "Sale History",
+                  href: "#history"
                 },
                 {
-                  text: "Fleet Sourcing",
+                  text: "Sales & Acquisition",
                   href: "#editions"
                 },
                 {
-                  text: "Market Capabilities",
+                  text: "Sales Excellence",
                   href: "#metrics"
                 }
               ]
