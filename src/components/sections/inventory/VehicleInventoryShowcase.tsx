@@ -50,7 +50,7 @@ const defaultVehicles: VehicleItem[] = [
     category: "Executive Sedans",
     price: "Sourced to Order",
     tag: "FEATURED FLEET",
-    imageSrc: "https://img.b2bpic.net/free-photo/modern-white-hatchback-driving-highway_169016-72413.jpg",
+    imageSrc: "https://img.b2bpic.net/free-photo/modern-white-hatchback-driving-highway_169016-72413.jpg?_wi=2",
     imageAlt: "Executive sedan fleet luxury vehicle",
     specs: {
       engine: "3.0L Turbo I6 / V8 Options",
