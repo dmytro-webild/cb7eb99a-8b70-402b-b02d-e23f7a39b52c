@@ -29,8 +29,8 @@ export default function HomePage() {
           model="2025 MODEL"
           introDelay={2.6}
           media="image"
-          productImageSrc="photo://2025 BMW 740 luxury sedan side profile"
-          productImageAlt="2025 BMW 740i luxury executive sedan side profile"
+          productImageSrc="https://img.b2bpic.net/free-photo/young-man-sitting-car-car-showroom_1303-15130.jpg"
+          productImageAlt="Young man sitting in car in a car showroom"
         />
       </div>
 
@@ -86,8 +86,8 @@ export default function HomePage() {
             scale: 0.75
           }}
           media="image"
-          productImageSrc="photo://silver BMW 740 luxury sedan front headlight grill"
-          productImageAlt="Silver 2025 BMW 740 luxury sedan front detail"
+          productImageSrc="https://img.b2bpic.net/free-photo/white-car-garage_417767-505.jpg"
+          productImageAlt="White car in the garage"
         />
       </div>
 
@@ -115,8 +115,8 @@ export default function HomePage() {
             ry: 396
           }}
           media="image"
-          productImageSrc="photo://BMW 740 luxury sedan driving on road at dusk"
-          productImageAlt="2025 BMW 740 luxury sedan driving on road"
+          productImageSrc="https://img.b2bpic.net/free-photo/car-is-driving-road-night-forest_169016-28483.jpg"
+          productImageAlt="The car is driving on the road at night in the forest"
         />
       </div>
 
@@ -161,8 +161,8 @@ export default function HomePage() {
             }
           ]}
           media="image"
-          productImageSrc="photo://BMW 740 luxury car interior dashboard curved display"
-          productImageAlt="2025 BMW 740 interior dashboard and curved display"
+          productImageSrc="https://img.b2bpic.net/free-photo/woman-driving-car-touchscreen-map-display-modern-vehicle-interior_169016-68740.jpg"
+          productImageAlt="Woman driving car touchscreen map display modern vehicle interior"
         />
       </div>
 
