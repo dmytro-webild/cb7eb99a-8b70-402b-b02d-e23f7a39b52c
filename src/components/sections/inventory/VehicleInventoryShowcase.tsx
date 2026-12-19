@@ -24,7 +24,7 @@ export type VehicleItem = {
   make: string;
   category: "Executive Sedans" | "Supercars & Exotics" | "Luxury SUVs" | "Grand Tourers";
   price: string;
-  tag: "JUST ARRIVED" | "FEATURED FLEET" | "IN STOCK" | "EXECUTIVE SPEC";
+  tag: "SOURCED TO ORDER" | "FEATURED FLEET" | "ON-DEMAND" | "CUSTOM SPEC";
   imageSrc: string;
   imageAlt: string;
   specs: {
@@ -44,233 +44,177 @@ export type VehicleItem = {
 
 const defaultVehicles: VehicleItem[] = [
   {
-    id: "bmw-740i",
-    title: "BMW 740i xDrive Executive Sedan",
-    make: "BMW",
+    id: "executive-fleet",
+    title: "Executive Sedan Fleet Sourcing",
+    make: "BMW & Mercedes",
     category: "Executive Sedans",
-    price: "Inquire",
+    price: "Sourced to Order",
     tag: "FEATURED FLEET",
     imageSrc: "https://img.b2bpic.net/free-photo/modern-white-hatchback-driving-highway_169016-72413.jpg",
-    imageAlt: "Modern white hatchback driving on a highway",
+    imageAlt: "Executive sedan fleet luxury vehicle",
     specs: {
-      engine: "3.0L BMW TwinPower Turbo Inline 6",
-      hp: "TwinPower Turbo I6",
-      acceleration: "High Performance Sprint",
-      mileage: "Delivery Miles",
-      drivetrain: "xDrive Intelligent AWD",
-      transmission: "8-Speed Sport Automatic",
-      exteriorColor: "Mineral White Metallic",
-      interiorColor: "Amarone Extension Merino Leather",
-      stockId: "NART-EXEC-740",
+      engine: "3.0L Turbo I6 / V8 Options",
+      hp: "Bespoke Powertrains",
+      acceleration: "Executive Fleet Spec",
+      mileage: "Factory New / Delivery Miles",
+      drivetrain: "Intelligent AWD / RWD",
+      transmission: "8-Speed Automatic",
+      exteriorColor: "Custom Order Palette",
+      interiorColor: "Executive Leather Suite",
+      stockId: "FLEET-EXEC-01",
     },
     highlights: [
-      "Executive Rear Seating Package with Theatre Screen",
-      "Bowers & Wilkins Diamond Surround Sound System",
-      "M Sport Professional Package with Black Kidney Grille",
-      "Panoramic Sky Lounge LED Roof & Automatic Soft-Close Doors",
+      "Bespoke corporate and executive transport fleet procurement",
+      "Executive Rear Seating Suites & Theatre entertainment packages",
+      "Tailored lease, purchase, and multi-vehicle delivery agreements",
+      "Full factory warranty and white-glove enclosed delivery",
     ],
-    description: "The flagship BMW 740i xDrive combines executive elegance with modern powertrain innovation. Finished in Mineral White over Merino Leather, fully equipped with rear theatre suite and M Sport Pro trims.",
+    description: "We procure and deliver executive flagship sedans (BMW 7 Series, Mercedes-Maybach S-Class, Audi A8) configured precisely to corporate or executive transport specifications.",
   },
   {
-    id: "porsche-gt3",
-    title: "Porsche GT3 RS",
-    make: "Porsche",
+    id: "exotic-fleet",
+    title: "Supercar & Exotic Fleet Acquisition",
+    make: "Porsche & Ferrari",
     category: "Supercars & Exotics",
-    price: "Inquire",
-    tag: "JUST ARRIVED",
+    price: "Sourced to Order",
+    tag: "SOURCED TO ORDER",
     imageSrc: "https://images.pexels.com/photos/1179863/pexels-photo-1179863.jpeg?auto=compress&cs=tinysrgb&w=1600&_wi=1",
-    imageAlt: "Porsche GT3 RS sports car in showroom",
+    imageAlt: "Porsche GT3 RS exotic supercar fleet sourcing",
     specs: {
-      engine: "4.0L Naturally Aspirated Flat-6",
-      hp: "Naturally Aspirated Flat-6",
-      acceleration: "Track Performance Sprint",
-      mileage: "Low Mileage",
-      drivetrain: "Rear-Wheel Drive (RWD)",
-      transmission: "7-Speed Porsche Doppelkupplung (PDK)",
-      exteriorColor: "GT Silver Metallic / Acid Green accents",
-      interiorColor: "Black Race-Tex with Guards Red stitching",
-      stockId: "NART-GT3-RS",
+      engine: "Naturally Aspirated / Twin-Turbo V8/V10",
+      hp: "High-Output Performance",
+      acceleration: "Track Performance Spec",
+      mileage: "Collector / Mint Spec",
+      drivetrain: "Rear-Wheel Drive / Performance AWD",
+      transmission: "Dual-Clutch PDK / Sequential",
+      exteriorColor: "Heritage & PTS Color Specs",
+      interiorColor: "Race-Tex / Lightweight Carbon Buckets",
+      stockId: "FLEET-EXOTIC-02",
     },
     highlights: [
-      "Weissach Package with Exposed Carbon Fiber Aerodynamics",
-      "Porsche Ceramic Composite Brakes (PCCB)",
-      "Active DRS Rear Wing with Downforce Telemetry",
-      "Magnesium Lightweight Forged Center-Lock Wheels",
+      "Access to off-market and limited-production exotic sports cars",
+      "Weissach, Clubsport, and aero-package sourcing",
+      "Comprehensive multi-point mechanical inspection & history verification",
+      "Worldwide enclosed transport and door-to-door concierge delivery",
     ],
-    description: "Uncompromised track engineering refined for the street. Featuring the Weissach Package, carbon bucket seats, and telemetry recording for the ultimate supercar collector.",
+    description: "Curated exotic vehicle procurement for private collectors and enthusiast fleets. We locate hard-to-find build slots, Weissach packages, and mint-condition supercars.",
   },
   {
-    id: "amg-gt63",
-    title: "Mercedes-AMG GT 63 Coupe",
+    id: "amg-performance-fleet",
+    title: "AMG & Performance Coupe Fleet",
     make: "Mercedes-AMG",
     category: "Supercars & Exotics",
-    price: "Inquire",
-    tag: "IN STOCK",
+    price: "Sourced to Order",
+    tag: "ON-DEMAND",
     imageSrc: "https://img.b2bpic.net/free-photo/futuristic-sports-car_23-2151955580.jpg",
-    imageAlt: "Futuristic sports car",
+    imageAlt: "Mercedes AMG GT performance sports car",
     specs: {
       engine: "4.0L Handcrafted AMG V8 Biturbo",
-      hp: "Handcrafted AMG V8 Biturbo",
-      acceleration: "V8 Biturbo Sprint",
-      mileage: "Low Mileage",
-      drivetrain: "AMG Performance 4MATIC+ AWD",
+      hp: "V8 Biturbo Power",
+      acceleration: "Sub-3.5s Sprint Spec",
+      mileage: "Low Miles / New",
+      drivetrain: "AMG Performance 4MATIC+",
       transmission: "AMG SPEEDSHIFT MCT 9-Speed",
-      exteriorColor: "MANUFAKTUR Patagonia Red Metallic",
-      interiorColor: "Nappa Leather Black with Yellow Stitching",
-      stockId: "NART-AMG-GT63",
+      exteriorColor: "MANUFAKTUR Custom Paint",
+      interiorColor: "Nappa Leather / Contrast Stitching",
+      stockId: "FLEET-PERF-03",
     },
     highlights: [
-      "AMG ACTIVE RIDE CONTROL Suspension with Active Roll Stabilization",
-      "AMG Aerodynamic Package with Active Air Control System",
-      "Burmester 3D High-End Surround Sound",
-      "Head-Up Display with AMG Track Pace Telemetry",
+      "Active Roll Stabilization and active aerodynamics configuration",
+      "AMG Track Pace telemetry & Burmester high-end sound options",
+      "Complete multi-vehicle fleet matching for luxury rental or corporate showcase",
+      "Direct factory network procurement across North America and Europe",
     ],
-    description: "The AMG GT 63 delivers pure V8 Biturbo muscle paired with intelligent all-wheel drive, active aero, and luxury coupe proportions.",
+    description: "Handcrafted V8 Biturbo performance coupes procured on demand. Engineered for clients seeking aggressive styling, all-wheel drive stability, and luxury refinement.",
   },
   {
-    id: "rangerover-sv",
-    title: "Range Rover SV Autobiography",
-    make: "Range Rover",
+    id: "luxury-suv-fleet",
+    title: "Luxury & VIP SUV Fleet Sourcing",
+    make: "Range Rover & Porsche",
     category: "Luxury SUVs",
-    price: "Inquire",
-    tag: "EXECUTIVE SPEC",
+    price: "Sourced to Order",
+    tag: "CUSTOM SPEC",
     imageSrc: "https://images.pexels.com/photos/1179863/pexels-photo-1179863.jpeg?auto=compress&cs=tinysrgb&w=1600&_wi=2",
-    imageAlt: "Range Rover SV luxury SUV black in showroom",
+    imageAlt: "Range Rover SV luxury SUV fleet sourcing",
     specs: {
-      engine: "4.4L Twin-Turbo V8 Mild-Hybrid",
-      hp: "Twin-Turbo V8 Mild-Hybrid",
-      acceleration: "Smooth Executive Sprint",
+      engine: "Twin-Turbo V8 / Mild-Hybrid Options",
+      hp: "High-Capacity V8",
+      acceleration: "Executive SUV Power",
       mileage: "Delivery Miles",
-      drivetrain: "All-Wheel Drive (AWD)",
-      transmission: "8-Speed Automatic with CommandShift",
-      exteriorColor: "Ligurian Black Satin",
-      interiorColor: "SV Serenity Near-Aniline Leather",
-      stockId: "NART-RR-SV",
+      drivetrain: "Intelligent All-Wheel Drive",
+      transmission: "8-Speed Automatic",
+      exteriorColor: "Satin / Gloss Custom Finishes",
+      interiorColor: "SV Serenity 4-Seat Executive Suite",
+    stockId: "FLEET-SUV-04",
     },
     highlights: [
-      "SV Signature Suite with Deployable Club Table & Refrigerated Compartment",
-      "SV Forged Dark Grey Alloy Wheels",
-      "Meridian Signature Sound System",
-      "Executive Class Comfort Plus Rear Seats with Hot Stone Massage",
+      "4-Seat Executive Class suites with deployable tables and massage",
+      "Armored and VIP security transport preparation options",
+      "Multi-vehicle executive fleet orders for corporate escorts",
+      "Active noise cancellation and acoustic luxury cabin packages",
     ],
-    description: "The peak of bespoke SUV luxury. SV Signature 4-seat configuration with deployable desk, champagne cooler, and whisper-quiet active noise cancellation.",
+    description: "Ultra-luxury SUV fleets (Range Rover SV, Porsche Cayenne Turbo, Escalade IQ) tailored for high-profile client transport, executive mobility, and VIP fleets.",
   },
   {
-    id: "bentley-continental",
-    title: "Bentley Continental GT Speed W12",
-    make: "Bentley",
+    id: "grand-tourer-fleet",
+    title: "Grand Tourer Fleet Procurement",
+    make: "Bentley & Aston Martin",
     category: "Grand Tourers",
-    price: "Inquire",
+    price: "Sourced to Order",
     tag: "FEATURED FLEET",
     imageSrc: "https://images.pexels.com/photos/1179863/pexels-photo-1179863.jpeg?auto=compress&cs=tinysrgb&w=1600&_wi=3",
-    imageAlt: "Bentley Continental GT grand tourer in showroom",
+    imageAlt: "Bentley Continental GT grand tourer",
     specs: {
-      engine: "6.0L Twin-Turbocharged W12",
-      hp: "Twin-Turbocharged W12",
-      acceleration: "Grand Tourer Sprint",
-      mileage: "Low Mileage",
+      engine: "W12 / Twin-Turbo V8 Engine",
+      hp: "High-Torque Grand Tourer",
+      acceleration: "Sub-3.8s Sprint Spec",
+      mileage: "Delivery Miles",
       drivetrain: "Active All-Wheel Drive",
-      transmission: "8-Speed Dual-Clutch Transmission",
-      exteriorColor: "Glacier White Satin",
-      interiorColor: "Beluga Leather with Hotspur Diamond Quill",
-      stockId: "NART-BENT-GT",
+      transmission: "8-Speed Dual-Clutch",
+      exteriorColor: "Satin Pearl & Metallic Custom",
+      interiorColor: "Mulliner Diamond Quill Leather",
+      stockId: "FLEET-GT-05",
     },
     highlights: [
-      "Bentley Rotating Display with Touchscreen & Analog Dials",
-      "Electronic All-Wheel Steering & Torque Vectoring by eLSD",
-      "Naim for Bentley Audio System",
-      "Mulliner Driving Specification with Speed Black Wheels",
+      "Bentley Rotating Display & Naim Audio system options",
+      "Mulliner bespoke leather tailoring and trim finishes",
+      "Long-distance high-comfort performance capability",
+      "Concierge procurement across verified global dealer channels",
     ],
-    description: "A testament to grand touring perfection. Equipped with the legendary W12 twin-turbo engine, Bentley Rotating Display, and Mulliner custom quilting.",
+    description: "The peak of bespoke long-distance luxury. We source bespoke Continental GT W12 and Aston Martin DB12 models to complete high-end private vehicle collections.",
   },
   {
-    id: "audi-rs7",
-    title: "Audi RS7 Sportback Performance",
-    make: "Audi",
+    id: "performance-sedan-fleet",
+    title: "High-Performance Fleet Options",
+    make: "Audi RS & BMW M",
     category: "Executive Sedans",
-    price: "Inquire",
-    tag: "IN STOCK",
+    price: "Sourced to Order",
+    tag: "ON-DEMAND",
     imageSrc: "https://images.pexels.com/photos/1179863/pexels-photo-1179863.jpeg?auto=compress&cs=tinysrgb&w=1600&_wi=4",
-    imageAlt: "Audi RS7 Sportback gray luxury performance car",
+    imageAlt: "Audi RS7 performance sedan fleet",
     specs: {
       engine: "4.0L Twin-Turbo V8 TFSI",
-      hp: "Twin-Turbo V8 TFSI",
-      acceleration: "quattro Launch Control",
-      mileage: "Low Mileage",
-      drivetrain: "quattro Permanent AWD with Sport Differential",
-      transmission: "8-Speed Tiptronic Automatic",
-      exteriorColor: "Nardo Gray",
-      interiorColor: "Black Valcona Leather with RS Red Stitching",
-      stockId: "NART-RS7-PERF",
+      hp: "quattro Launch Spec",
+      acceleration: "Track-Tested Sprint",
+      mileage: "Mint / Delivery Miles",
+      drivetrain: "quattro Permanent AWD / Sport Diff",
+      transmission: "8-Speed Tiptronic",
+      exteriorColor: "Nardo Gray & Custom Colors",
+      interiorColor: "RS Valcona Leather Suite",
+      stockId: "FLEET-RS-06",
     },
     highlights: [
-      "RS Design Package in Crimson Red",
-      "Bang & Olufsen Advanced 3D Sound System",
-      "RS Dynamic Package Plus with Speed Limiter",
-      "Carbon Optic Package with Matte Black Wheels",
+      "Dynamic Package Plus and ceramic brake options",
+      "Bang & Olufsen Advanced 3D surround sound",
+      "Versatile 5-door executive sportback versatility",
+      "Immediate acquisition assistance through dealer network",
     ],
-    description: "Form meets extreme performance. The RS7 Sportback Performance pumps twin-turbo horsepower through quattro AWD while providing 5-door executive versatility.",
-  },
-  {
-    id: "aston-db12",
-    title: "Aston Martin DB12 GT",
-    make: "Aston Martin",
-    category: "Grand Tourers",
-    price: "Inquire",
-    tag: "JUST ARRIVED",
-    imageSrc: "https://images.pexels.com/photos/1179863/pexels-photo-1179863.jpeg?auto=compress&cs=tinysrgb&w=1600&_wi=5",
-    imageAlt: "Aston Martin DB12 GT sports car blue",
-    specs: {
-      engine: "4.0L Twin-Turbo V8",
-      hp: "Twin-Turbo V8 Engine",
-      acceleration: "Super Tourer Sprint",
-      mileage: "Low Mileage",
-      drivetrain: "Rear-Wheel Drive with Electronic Rear Differential",
-      transmission: "8-Speed Automatic",
-      exteriorColor: "Iridescent Emerald",
-      interiorColor: "Onyx Black & Metallic Blue Bridge of Weir Leather",
-      stockId: "NART-DB12-GT",
-    },
-    highlights: [
-      "Bespoke Bowers & Wilkins Surround Audio",
-      "Next-Generation Infotainment with Touch Display",
-      "Michelin Pilot Sport AML Spec Tires",
-      "Carbon Fiber Exterior Lower Package",
-    ],
-    description: "The world's first Super Tourer. Twin-turbo V8, revolutionary infotainment system, and handcrafted British leather tailoring.",
-  },
-  {
-    id: "porsche-cayenne",
-    title: "Porsche Cayenne Turbo E-Hybrid",
-    make: "Porsche",
-    category: "Luxury SUVs",
-    price: "Inquire",
-    tag: "IN STOCK",
-    imageSrc: "https://images.pexels.com/photos/1179863/pexels-photo-1179863.jpeg?auto=compress&cs=tinysrgb&w=1600&_wi=6",
-    imageAlt: "Porsche Cayenne Turbo SUV luxury in showroom",
-    specs: {
-      engine: "4.0L V8 Twin-Turbo + Electric Motor",
-      hp: "V8 Twin-Turbo Hybrid",
-      acceleration: "E-Hybrid Turbo Boost",
-      mileage: "Low Mileage",
-      drivetrain: "Porsche Traction Management (PTM) AWD",
-      transmission: "8-Speed Tiptronic S",
-      exteriorColor: "Algarve Blue Metallic",
-      interiorColor: "Smooth-Finish Black Leather",
-      stockId: "NART-CAY-HYBRID",
-    },
-    highlights: [
-      "Adaptive Air Suspension with Dual-Chamber Technology",
-      "HD-Matrix LED Headlights with Precision Optics",
-      "Porsche Dynamic Chassis Control (PDCC) Active Anti-Roll",
-      "Sport Chrono Package with Mode Switch & Off-Road Modes",
-    ],
-    description: "Combined hybrid power makes this the most capable Cayenne ever built, balancing zero-emission electric range with supercar SUV sprint capability.",
+    description: "Extreme performance combined with 5-door utility. Ideal for clients requiring everyday usability with track-ready power and all-weather traction.",
   },
 ];
 
 const categories = [
-  "All Fleet",
+  "All Fleet Lineup",
   "Executive Sedans",
   "Supercars & Exotics",
   "Luxury SUVs",
@@ -290,14 +234,14 @@ const ease: [number, number, number, number] = [0.215, 0.61, 0.355, 1];
 export default function VehicleInventoryShowcase({
   vehicles = defaultVehicles,
   label = "DEALER FLEET",
-  title = "INVENTORY",
-  subtitle = "Explore our curated multi-brand inventory of hand-selected luxury sedans, exotic supercars, high-performance SUVs, and grand tourers. Ready for immediate delivery nationwide.",
+  title = "FLEET LINEUP & SOURCING",
+  subtitle = "NART Auto procures, manages, and delivers custom luxury dealer fleets on demand. We do not publish static inventory—every vehicle is acquired and tailored to your exact specification.",
   className,
 }: VehicleInventoryShowcaseProps) {
   const reduce = useReducedMotion();
   const kit = useKitMotion();
 
-  const [activeCategory, setActiveCategory] = useState<string>("All Fleet");
+  const [activeCategory, setActiveCategory] = useState<string>("All Fleet Lineup");
   const [searchQuery, setSearchQuery] = useState("");
   const [sortBy, setSortBy] = useState<"featured" | "name">("featured");
   const [selectedVehicle, setSelectedVehicle] = useState<VehicleItem | null>(null);
@@ -305,7 +249,7 @@ export default function VehicleInventoryShowcase({
   const filteredVehicles = useMemo(() => {
     return vehicles
       .filter((v) => {
-        const matchesCategory = activeCategory === "All Fleet" || v.category === activeCategory;
+        const matchesCategory = activeCategory === "All Fleet Lineup" || v.category === activeCategory;
         const matchesSearch =
           v.title.toLowerCase().includes(searchQuery.toLowerCase()) ||
           v.make.toLowerCase().includes(searchQuery.toLowerCase()) ||
@@ -326,7 +270,7 @@ export default function VehicleInventoryShowcase({
   return (
     <section
       id="inventory"
-      aria-label="Vehicle Inventory & Listings"
+      aria-label="Dealer Fleet & Procurement Capabilities"
       className={cn("relative py-[var(--section-space)] text-foreground overflow-hidden", className)}
     >
       <div className="mx-auto w-[var(--container)] flex flex-col gap-[clamp(2rem,4vw,3.5rem)]">
@@ -366,6 +310,21 @@ export default function VehicleInventoryShowcase({
               {subtitle}
             </motion.p>
           )}
+
+          {/* On-Demand Notice Banner */}
+          <motion.div
+            initial={reduce ? false : { opacity: 0, y: 10 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: kit.base, ease, delay: 0.25 }}
+            className="mt-2 p-4 border border-accent/40 bg-card flex items-start gap-3"
+          >
+            <ShieldCheck className="size-5 text-accent shrink-0 mt-0.5" />
+            <div className="text-xs text-foreground/80 leading-relaxed font-sans">
+              <span className="font-semibold text-foreground uppercase font-mono block mb-0.5">On-Demand Fleet Model</span>
+              We do not display public vehicle inventory. Our concierge team acquires, inspects, and transports vehicles directly matching your desired brand, trim, and spec.
+            </div>
+          </motion.div>
         </div>
 
         {/* Featured Flagship Spotlight */}
@@ -381,10 +340,10 @@ export default function VehicleInventoryShowcase({
               <div className="lg:col-span-7 flex flex-col gap-6">
                 <div className="flex flex-wrap items-center gap-3">
                   <span className="px-3 py-1 bg-accent text-accent-foreground text-[length:var(--text-label)] font-mono tracking-wider uppercase">
-                    FLAGSHIP SPOTLIGHT
+                    FLEET CAPABILITY SPOTLIGHT
                   </span>
                   <span className="px-3 py-1 bg-foreground/10 text-foreground text-[length:var(--text-label)] font-mono uppercase">
-                    {featuredSpotlight.specs.stockId}
+                    ON-DEMAND SOURCING
                   </span>
                 </div>
 
@@ -398,7 +357,7 @@ export default function VehicleInventoryShowcase({
                 {/* Specs quick grid */}
                 <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-4 border-t border-border">
                   <div>
-                    <p className="text-[length:var(--text-label)] text-foreground/50 uppercase font-mono">Engine</p>
+                    <p className="text-[length:var(--text-label)] text-foreground/50 uppercase font-mono">Engine Options</p>
                     <p className="text-xs font-medium text-foreground truncate">{featuredSpotlight.specs.engine}</p>
                   </div>
                   <div>
@@ -406,8 +365,8 @@ export default function VehicleInventoryShowcase({
                     <p className="text-xs font-medium text-foreground">{featuredSpotlight.specs.hp}</p>
                   </div>
                   <div>
-                    <p className="text-[length:var(--text-label)] text-foreground/50 uppercase font-mono">Performance</p>
-                    <p className="text-xs font-medium text-foreground">{featuredSpotlight.specs.acceleration}</p>
+                    <p className="text-[length:var(--text-label)] text-foreground/50 uppercase font-mono">Delivery</p>
+                    <p className="text-xs font-medium text-foreground">{featuredSpotlight.specs.mileage}</p>
                   </div>
                   <div>
                     <p className="text-[length:var(--text-label)] text-foreground/50 uppercase font-mono">Pricing</p>
@@ -420,10 +379,10 @@ export default function VehicleInventoryShowcase({
                     onClick={() => setSelectedVehicle(featuredSpotlight)}
                     className="btn-primary"
                   >
-                    <span className="btn-label">Explore Full Specs</span>
+                    <span className="btn-label">Request Fleet Spec</span>
                   </button>
                   <a href="#contact" className="btn-secondary">
-                    <span className="btn-label">Inquire About Vehicle</span>
+                    <span className="btn-label">Inquire About Fleet</span>
                   </a>
                 </div>
               </div>
@@ -472,7 +431,7 @@ export default function VehicleInventoryShowcase({
                 <Search className="absolute left-3 top-1/2 -translate-y-1/2 size-4 text-foreground/40" />
                 <input
                   type="text"
-                  placeholder="Search model, V8, AWD..."
+                  placeholder="Search fleet, V8, AWD..."
                   value={searchQuery}
                   onChange={(e) => setSearchQuery(e.target.value)}
                   className="w-full pl-9 pr-3 py-2 bg-card text-xs text-foreground border border-border font-sans placeholder:text-foreground/40 focus:border-foreground focus:outline-none"
@@ -499,7 +458,7 @@ export default function VehicleInventoryShowcase({
           </div>
         </div>
 
-        {/* Listings Grid */}
+        {/* Fleet Capabilities Grid */}
         {filteredVehicles.length > 0 ? (
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
             {filteredVehicles.map((vehicle, index) => (
@@ -565,7 +524,7 @@ export default function VehicleInventoryShowcase({
                       onClick={() => setSelectedVehicle(vehicle)}
                       className="text-xs font-medium text-foreground hover:text-accent flex items-center gap-1 group/btn font-sans"
                     >
-                      <span>View Specifications</span>
+                      <span>Sourcing Options</span>
                       <ChevronRight className="size-3.5 transition-transform group-hover/btn:translate-x-0.5" />
                     </button>
 
@@ -583,13 +542,13 @@ export default function VehicleInventoryShowcase({
         ) : (
           <div className="p-12 text-center border border-dashed border-border bg-card flex flex-col items-center gap-3">
             <Filter className="size-8 text-foreground/40" />
-            <p className="text-base font-medium">No inventory listings match your search criteria.</p>
+            <p className="text-base font-medium">No fleet categories match your search criteria.</p>
             <p className="text-xs text-foreground/60 max-w-md">
-              Try adjusting your category filter or search keywords. You can also contact our sales team to source a custom vehicle.
+              Try adjusting your category filter or search keywords. You can also contact our concierge team to submit a custom vehicle sourcing request.
             </p>
             <button
               onClick={() => {
-                setActiveCategory("All Fleet");
+                setActiveCategory("All Fleet Lineup");
                 setSearchQuery("");
               }}
               className="btn-secondary mt-2"
@@ -600,7 +559,7 @@ export default function VehicleInventoryShowcase({
         )}
       </div>
 
-      {/* Vehicle Specification Modal */}
+      {/* Fleet Specification & Sourcing Modal */}
       <AnimatePresence>
         {selectedVehicle && (
           <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-background/80 backdrop-blur-md">
@@ -615,7 +574,7 @@ export default function VehicleInventoryShowcase({
               <button
                 onClick={() => setSelectedVehicle(null)}
                 className="absolute top-4 right-4 p-2 text-foreground/60 hover:text-foreground border border-border bg-background transition-colors"
-                aria-label="Close vehicle details"
+                aria-label="Close fleet details"
               >
                 <X className="size-5" />
               </button>
@@ -627,7 +586,7 @@ export default function VehicleInventoryShowcase({
                     <span className="px-2.5 py-0.5 bg-accent text-accent-foreground text-[0.625rem] font-mono uppercase">
                       {selectedVehicle.tag}
                     </span>
-                    <span className="text-xs text-foreground/60 font-mono">Stock #: {selectedVehicle.specs.stockId}</span>
+                    <span className="text-xs text-foreground/60 font-mono">Ref ID: {selectedVehicle.specs.stockId}</span>
                   </div>
                   <h2 className="text-[length:var(--text-h2)] [font-family:var(--font-heading)] [text-transform:var(--display-case,uppercase)] leading-tight">
                     {selectedVehicle.title}
@@ -646,10 +605,10 @@ export default function VehicleInventoryShowcase({
                   </div>
 
                   <div className="md:col-span-5 flex flex-col gap-4">
-                    <h3 className="text-base font-semibold border-b border-border pb-2 [font-family:var(--font-heading)] uppercase">Technical Overview</h3>
+                    <h3 className="text-base font-semibold border-b border-border pb-2 [font-family:var(--font-heading)] uppercase">Sourcing Overview</h3>
                     <dl className="grid grid-cols-1 gap-2 text-xs font-sans">
                       <div className="flex justify-between py-1 border-b border-border/60">
-                        <dt className="text-foreground/60">Engine</dt>
+                        <dt className="text-foreground/60">Engine Options</dt>
                         <dd className="font-medium text-right text-foreground">{selectedVehicle.specs.engine}</dd>
                       </div>
                       <div className="flex justify-between py-1 border-b border-border/60">
@@ -669,11 +628,11 @@ export default function VehicleInventoryShowcase({
                         <dd className="font-medium text-right text-foreground">{selectedVehicle.specs.transmission}</dd>
                       </div>
                       <div className="flex justify-between py-1 border-b border-border/60">
-                        <dt className="text-foreground/60">Exterior</dt>
+                        <dt className="text-foreground/60">Exterior Finish</dt>
                         <dd className="font-medium text-right text-foreground">{selectedVehicle.specs.exteriorColor}</dd>
                       </div>
                       <div className="flex justify-between py-1 border-b border-border/60">
-                        <dt className="text-foreground/60">Interior</dt>
+                        <dt className="text-foreground/60">Interior Spec</dt>
                         <dd className="font-medium text-right text-foreground">{selectedVehicle.specs.interiorColor}</dd>
                       </div>
                     </dl>
@@ -682,7 +641,7 @@ export default function VehicleInventoryShowcase({
 
                 {/* Highlights */}
                 <div className="flex flex-col gap-3 pt-4 border-t border-border">
-                  <h3 className="text-sm font-semibold uppercase tracking-wider font-mono">Key Options & Equipment</h3>
+                  <h3 className="text-sm font-semibold uppercase tracking-wider font-mono">Fleet Procurement Services</h3>
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-2 text-xs">
                     {selectedVehicle.highlights.map((h, i) => (
                       <div key={i} className="flex items-start gap-2 bg-background/50 p-2.5 border border-border">
@@ -696,21 +655,21 @@ export default function VehicleInventoryShowcase({
                 {/* Action footer */}
                 <div className="flex flex-wrap items-center justify-between gap-4 pt-4 border-t border-border">
                   <p className="text-xs text-foreground/60 font-sans">
-                    Includes 150-Point Inspection & Nationwide Enclosed Transport.
+                    Includes 150-Point Inspection & Nationwide Enclosed Delivery.
                   </p>
                   <div className="flex items-center gap-3">
                     <button
                       onClick={() => setSelectedVehicle(null)}
                       className="btn-secondary"
                     >
-                      <span className="btn-label">Back to Listings</span>
+                      <span className="btn-label">Back to Lineup</span>
                     </button>
                     <a
                       href="#contact"
                       onClick={() => setSelectedVehicle(null)}
                       className="btn-primary"
                     >
-                      <span className="btn-label">Inquire For Purchase</span>
+                      <span className="btn-label">Submit Fleet Request</span>
                     </a>
                   </div>
                 </div>

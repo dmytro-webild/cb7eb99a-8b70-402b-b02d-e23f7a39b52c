@@ -44,8 +44,8 @@ export default function HomePage() {
       <div id="inventory" data-webild-section="VehicleInventoryShowcase" data-webild-section-id="VehicleInventoryShowcase-1" data-section="inventory">
         <VehicleInventoryShowcase
           label="DEALER FLEET"
-          title="INVENTORY"
-          subtitle="Explore our curated multi-brand inventory of hand-selected luxury sedans, exotic supercars, high-performance SUVs, and grand tourers. Ready for immediate delivery nationwide."
+          title="FLEET LINEUP & SOURCING"
+          subtitle="NART Auto procures, manages, and delivers custom luxury dealer fleets on demand. We do not publish static inventory—every vehicle is acquired and tailored to your exact specification."
         />
       </div>
 
@@ -54,18 +54,18 @@ export default function HomePage() {
           title="DEALERSHIP"
           lines={[
             "multi-car",
-            "curated",
-            "luxury",
+            "fleet",
+            "procurement",
             "showroom"
           ]}
           items={[
             {
-              title: "Multi-Brand Luxury Fleet",
-              description: "Explore an exceptional inventory of top luxury and exotic brands including BMW, Mercedes-Benz, Porsche, Range Rover, Bentley, and Aston Martin."
+              title: "On-Demand Fleet Procurement",
+              description: "Custom procurement of premier executive fleets and luxury vehicles across top automotive brands including BMW, Mercedes-Benz, Porsche, Range Rover, Bentley, and Aston Martin."
             },
             {
-              title: "White-Glove Concierge Sales",
-              description: "Comprehensive multi-point inspections, nationwide enclosed transport, competitive financing, and bespoke vehicle sourcing for discerning buyers."
+              title: "White-Glove Concierge Fleet Service",
+              description: "Comprehensive multi-point inspections, nationwide enclosed transport, competitive fleet financing, and bespoke vehicle sourcing for discerning clients."
             }
           ]}
           model={{
@@ -74,7 +74,7 @@ export default function HomePage() {
           }}
           media="image"
           productImageSrc="https://img.b2bpic.net/free-photo/medium-shot-two-women-looking-clipboard_23-2148266131.jpg"
-          productImageAlt="Sales team reviewing vehicle inventory specs"
+          productImageAlt="Sales team reviewing fleet procurement specs"
         />
       </div>
 
@@ -84,8 +84,8 @@ export default function HomePage() {
           title="EXCELLENCE"
           items={[
             {
-              label: "Multi-Brand Selection",
-              value: "Premium luxury sedans, sports cars, and SUVs in stock for immediate delivery."
+              label: "Bespoke Fleet Selection",
+              value: "Executive sedans, exotic supercars, and luxury SUVs procured on demand."
             },
             {
               label: "Nationwide Transport",
@@ -106,24 +106,24 @@ export default function HomePage() {
         <TestimonialAxisCounter
           items={[
             {
-              quote: "NART Auto Sales had an incredible selection of multi-brand luxury vehicles. I found my dream Porsche GT Coupe and the purchase was effortless.",
+              quote: "NART Auto sourced our executive fleet with incredible efficiency. Their multi-brand dealer network delivered the exact specs we required.",
               name: "Jonathan Miller",
-              role: "Supercar Enthusiast"
+              role: "Corporate Fleet Director"
             },
             {
-              quote: "Buying remotely from their multi-car showroom was seamless. Delivered right to my driveway in enclosed transport.",
+              quote: "Ordering our custom luxury SUV fleet was completely seamless. Delivered right to our venue in enclosed transport.",
               name: "Tyler Foster",
-              role: "Verified Buyer"
+              role: "Verified Client"
             },
             {
-              quote: "The multi-point inspection and transparent pricing make NART the premier dealership for exotic and executive cars.",
+              quote: "The multi-point inspection and transparent fleet pricing make NART the premier dealership for bespoke executive car procurement.",
               name: "Grace Shaw",
-              role: "Collector"
+              role: "Private Collector"
             },
             {
-              quote: "Phenomenal customer experience. Their showroom inventory has the finest specs across top luxury brands.",
+              quote: "Phenomenal concierge service. Their team located two limited-production GT specs that no local dealer could find.",
               name: "Jacob Fletcher",
-              role: "Luxury Car Owner"
+              role: "Enthusiast & Collector"
             }
           ]}
           media="image"
@@ -135,20 +135,20 @@ export default function HomePage() {
           title="DEALERSHIP FAQ"
           items={[
             {
-              question: "What car brands do you offer in your inventory?",
-              answer: "We curate a multi-brand selection of premier vehicles including BMW, Mercedes-AMG, Porsche, Land Rover, Audi, Bentley, and Aston Martin."
+              question: "Do you maintain a public inventory of vehicles in stock?",
+              answer: "No, we operate on an on-demand fleet procurement model. Instead of publishing static inventory, we source, inspect, and deliver custom vehicle configurations tailored specifically to your order."
             },
             {
-              question: "Do you offer vehicle financing and trade-ins?",
-              answer: "Yes, we work with top-tier lenders to provide flexible financing options and offer competitive trade-in valuations for your vehicle."
+              question: "What car brands can you procure for luxury fleets?",
+              answer: "We curate and source multi-brand executive and exotic fleets from premier manufacturers including BMW, Mercedes-AMG, Porsche, Land Rover, Audi, Bentley, and Aston Martin."
             },
             {
-              question: "Can you source a specific vehicle model or specification?",
-              answer: "Our concierge team specializes in sourcing rare, limited-edition, and custom-spec luxury automobiles nationwide."
+              question: "Do you offer vehicle financing and trade-ins for fleet purchases?",
+              answer: "Yes, we work with top-tier financial institutions to provide flexible commercial leasing, competitive financing options, and valuation for trade-in vehicles."
             },
             {
-              question: "Do you provide nationwide delivery?",
-              answer: "Yes, we arrange enclosed, fully insured door-to-door vehicle transport anywhere across the United States."
+              question: "How does nationwide delivery work?",
+              answer: "We arrange enclosed, fully insured door-to-door transport for every vehicle in your fleet anywhere across the United States."
             }
           ]}
           media="image"
@@ -181,9 +181,9 @@ export default function HomePage() {
           ]}
           nameLabel="Full Name"
           emailLabel="Email Address"
-          messageLabel="Vehicle & Inventory Inquiry"
+          messageLabel="Dealer Fleet & Sourcing Inquiry"
           submitText="Send Inquiry"
-          successText="Thank you. Our luxury advisor will contact you shortly."
+          successText="Thank you. Our luxury fleet advisor will contact you shortly."
           sendingText="Sending..."
           errorText="Unable to send. Please try again."
         />
