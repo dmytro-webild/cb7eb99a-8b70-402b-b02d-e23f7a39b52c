@@ -78,7 +78,7 @@ const defaultVehicles: VehicleItem[] = [
     category: "Supercars & Exotics",
     price: "Inquire",
     tag: "JUST ARRIVED",
-    imageSrc: "https://images.pexels.com/photos/1179863/pexels-photo-1179863.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    imageSrc: "https://images.pexels.com/photos/1179863/pexels-photo-1179863.jpeg?auto=compress&cs=tinysrgb&w=1600&_wi=1",
     imageAlt: "Porsche GT3 RS sports car in showroom",
     specs: {
       engine: "4.0L Naturally Aspirated Flat-6",
@@ -134,7 +134,7 @@ const defaultVehicles: VehicleItem[] = [
     category: "Luxury SUVs",
     price: "Inquire",
     tag: "EXECUTIVE SPEC",
-    imageSrc: "https://images.pexels.com/photos/1179863/pexels-photo-1179863.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    imageSrc: "https://images.pexels.com/photos/1179863/pexels-photo-1179863.jpeg?auto=compress&cs=tinysrgb&w=1600&_wi=2",
     imageAlt: "Range Rover SV luxury SUV black in showroom",
     specs: {
       engine: "4.4L Twin-Turbo V8 Mild-Hybrid",
@@ -162,7 +162,7 @@ const defaultVehicles: VehicleItem[] = [
     category: "Grand Tourers",
     price: "Inquire",
     tag: "FEATURED FLEET",
-    imageSrc: "https://images.pexels.com/photos/1179863/pexels-photo-1179863.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    imageSrc: "https://images.pexels.com/photos/1179863/pexels-photo-1179863.jpeg?auto=compress&cs=tinysrgb&w=1600&_wi=3",
     imageAlt: "Bentley Continental GT grand tourer in showroom",
     specs: {
       engine: "6.0L Twin-Turbocharged W12",
@@ -190,7 +190,7 @@ const defaultVehicles: VehicleItem[] = [
     category: "Executive Sedans",
     price: "Inquire",
     tag: "IN STOCK",
-    imageSrc: "https://images.pexels.com/photos/1179863/pexels-photo-1179863.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    imageSrc: "https://images.pexels.com/photos/1179863/pexels-photo-1179863.jpeg?auto=compress&cs=tinysrgb&w=1600&_wi=4",
     imageAlt: "Audi RS7 Sportback gray luxury performance car",
     specs: {
       engine: "4.0L Twin-Turbo V8 TFSI",
@@ -218,7 +218,7 @@ const defaultVehicles: VehicleItem[] = [
     category: "Grand Tourers",
     price: "Inquire",
     tag: "JUST ARRIVED",
-    imageSrc: "https://images.pexels.com/photos/1179863/pexels-photo-1179863.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    imageSrc: "https://images.pexels.com/photos/1179863/pexels-photo-1179863.jpeg?auto=compress&cs=tinysrgb&w=1600&_wi=5",
     imageAlt: "Aston Martin DB12 GT sports car blue",
     specs: {
       engine: "4.0L Twin-Turbo V8",
@@ -246,7 +246,7 @@ const defaultVehicles: VehicleItem[] = [
     category: "Luxury SUVs",
     price: "Inquire",
     tag: "IN STOCK",
-    imageSrc: "https://images.pexels.com/photos/1179863/pexels-photo-1179863.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    imageSrc: "https://images.pexels.com/photos/1179863/pexels-photo-1179863.jpeg?auto=compress&cs=tinysrgb&w=1600&_wi=6",
     imageAlt: "Porsche Cayenne Turbo SUV luxury in showroom",
     specs: {
       engine: "4.0L V8 Twin-Turbo + Electric Motor",
