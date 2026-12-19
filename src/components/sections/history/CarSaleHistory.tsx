@@ -85,7 +85,7 @@ const SALE_HISTORY_DATA: SaleRecord[] = [
     engine: "6.0L Twin-Turbo W12",
     location: "Dallas, TX",
     status: "DELIVERED",
-    imageSrc: "https://img.b2bpic.net/free-photo/modern-white-hatchback-driving-highway_169016-72413.jpg",
+    imageSrc: "https://img.b2bpic.net/free-photo/modern-white-hatchback-driving-highway_169016-72413.jpg?_wi=1",
     imageAlt: "blue bentley continental gt luxury coupe",
     highlights: ["Mulliner Driving Specification", "Rotating Display", "Diamond Quilting"],
     description: "Transacted seamlessly for an executive client in Texas, featuring rare W12 powertrain and bespoke interior trim.",
