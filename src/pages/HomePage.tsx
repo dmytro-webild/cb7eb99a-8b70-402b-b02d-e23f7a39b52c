@@ -37,9 +37,7 @@ export default function HomePage() {
           modelLabel="DEALERSHIP"
           model="MULTI-CAR FLEET"
           introDelay={2.6}
-          media="image"
-          productImageSrc="https://img.b2bpic.net/free-photo/front-view-black-sedan-sport-car-bridge_114579-4068.jpg"
-          productImageAlt="Young couple talking to a sales person in a car showroom"
+          media="model"
         />
       </div>
 
