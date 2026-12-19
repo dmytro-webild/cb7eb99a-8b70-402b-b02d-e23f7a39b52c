@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Fraunces:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Fraunces:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Cormorant+Garamond:wght@400;500;600;700&display=swap");
 @import "tailwindcss";
 @import "./styles/animations.css";
 @import "./styles/masks.css";
@@ -10,15 +10,15 @@
 /* webild:theme-ai */
 :root {
   --backdrop-strength: 0.4;
-  --primary-cta: #2a1c13;
-  --primary-cta-text: #f8f3ea;
-  --secondary-cta: #e5dccd;
-  --secondary-cta-text: #2a1c13;
-  --background-accent: #8a5a34;
+  --primary-cta: #ead0c6;
+  --primary-cta-text: #140e0e;
+  --secondary-cta: #261c1b;
+  --secondary-cta-text: #f0e6e3;
+  --background-accent: #d9a796;
 
-  --background: #f3ede3;
-  --foreground: #2a1c13;
-  --card: #ebe3d6;
+  --background: #140e0e;
+  --foreground: #f0e6e3;
+  --card: #1e1616;
   --card-foreground: var(--foreground);
   --popover: var(--card);
   --popover-foreground: var(--foreground);
@@ -26,33 +26,33 @@
   --primary-foreground: var(--primary-cta-text);
   --secondary: var(--secondary-cta);
   --secondary-foreground: var(--secondary-cta-text);
-  --muted: #ebe3d6;
-  --muted-foreground: #6b5746;
+  --muted: #1e1616;
+  --muted-foreground: #b3a3a0;
   --accent: var(--background-accent);
-  --accent-foreground: #ffffff;
-  --deep: #2a1c13;
-  --deep-foreground: #f3ede3;
+  --accent-foreground: #140e0e;
+  --deep: #f0e2dc;
+  --deep-foreground: #140e0e;
   --destructive: #b3261e;
   --destructive-foreground: #ffffff;
-  --border: #d6c9b6;
-  --input: #d6c9b6;
+  --border: #362a28;
+  --input: #362a28;
   --ring: var(--primary-cta);
-  --tint-1: #8c7a68;
-  --tint-2: #ad9e8c;
-  --tint-3: #cdc2b1;
-  --backdrop-shade: 70 40 15;
+  --tint-1: #a8958f;
+  --tint-2: #786663;
+  --tint-3: #45383a;
+  --backdrop-shade: 235 200 185;
   --backdrop-light:
     radial-gradient(ellipse 55% 95% at 100% 0%, rgb(var(--backdrop-shade) / calc(0.3 * var(--backdrop-strength, 1))) 0%, rgb(var(--backdrop-shade) / calc(0.08 * var(--backdrop-strength, 1))) 60%, transparent 100%),
     linear-gradient(125deg, transparent 8%, rgb(var(--backdrop-shade) / calc(0.14 * var(--backdrop-strength, 1))) 28%, transparent 48%);
-  --backdrop-deep-shade: 255 245 230;
+  --backdrop-deep-shade: 20 14 14;
   --backdrop-deep:
     radial-gradient(ellipse 55% 95% at 100% 0%, rgb(var(--backdrop-deep-shade) / 0.12) 0%, rgb(var(--backdrop-deep-shade) / 0.03) 60%, transparent 100%),
     linear-gradient(125deg, transparent 8%, rgb(var(--backdrop-deep-shade) / 0.06) 28%, transparent 48%);
 
-  --font-heading: "Playfair Display", "Helvetica Neue", Helvetica, Arial, sans-serif;
-  --font-body: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-heading: "Cormorant Garamond", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-body: "Manrope", "Helvetica Neue", Helvetica, Arial, sans-serif;
   --font-label: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
-  --heading-weight: 400;
+  --heading-weight: 300;
   --heading-tracking: 0.01em;
   --heading-leading: 0.82;
   --mask-pad-t: 0.15em;
@@ -136,14 +136,14 @@
     margin: 0;
     background: var(--backdrop-light) fixed, var(--background);
     color: var(--foreground);
-    font-family: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-family: "Manrope", "Helvetica Neue", Helvetica, Arial, sans-serif;
     font-weight: 400;
     letter-spacing: 0;
     min-height: 100vh;
   }
 
   h1, h2, h3, h4, h5, h6 {
-    font-family: "Playfair Display", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-family: "Cormorant Garamond", "Helvetica Neue", Helvetica, Arial, sans-serif;
     font-weight: var(--heading-weight);
     letter-spacing: var(--heading-tracking);
     line-height: var(--heading-leading);
