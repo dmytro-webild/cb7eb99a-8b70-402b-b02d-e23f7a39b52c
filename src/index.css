@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Fraunces:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap");
 @import "tailwindcss";
 @import "./styles/animations.css";
 @import "./styles/masks.css";
@@ -10,15 +10,15 @@
 /* webild:theme-ai */
 :root {
   --backdrop-strength: 0.4;
-  --primary-cta: #e8d2ae;
-  --primary-cta-text: #17110b;
-  --secondary-cta: #2a2017;
-  --secondary-cta-text: #f1e8da;
-  --background-accent: #c99c5e;
+  --primary-cta: #2b1f05;
+  --primary-cta-text: #f9f2e2;
+  --secondary-cta: #e6d8b8;
+  --secondary-cta-text: #2b1f05;
+  --background-accent: #8a5d00;
 
-  --background: #17110b;
-  --foreground: #f1e8da;
-  --card: #211912;
+  --background: #f5ecd6;
+  --foreground: #2b1f05;
+  --card: #ede1c6;
   --card-foreground: var(--foreground);
   --popover: var(--card);
   --popover-foreground: var(--foreground);
@@ -26,31 +26,31 @@
   --primary-foreground: var(--primary-cta-text);
   --secondary: var(--secondary-cta);
   --secondary-foreground: var(--secondary-cta-text);
-  --muted: #211912;
-  --muted-foreground: #b0a28e;
+  --muted: #ede1c6;
+  --muted-foreground: #6b5a30;
   --accent: var(--background-accent);
-  --accent-foreground: #17110b;
-  --deep: #efe2cc;
-  --deep-foreground: #17110b;
+  --accent-foreground: #ffffff;
+  --deep: #3a2a06;
+  --deep-foreground: #f5ecd6;
   --destructive: #b3261e;
   --destructive-foreground: #ffffff;
-  --border: #3a2e22;
-  --input: #3a2e22;
+  --border: #d9c79e;
+  --input: #d9c79e;
   --ring: var(--primary-cta);
-  --tint-1: #a39581;
-  --tint-2: #75685a;
-  --tint-3: #463b2f;
-  --backdrop-shade: 230 205 165;
+  --tint-1: #9a8a5e;
+  --tint-2: #b8aa82;
+  --tint-3: #d6caa8;
+  --backdrop-shade: 110 75 0;
   --backdrop-light:
     radial-gradient(ellipse 55% 95% at 100% 0%, rgb(var(--backdrop-shade) / calc(0.3 * var(--backdrop-strength, 1))) 0%, rgb(var(--backdrop-shade) / calc(0.08 * var(--backdrop-strength, 1))) 60%, transparent 100%),
     linear-gradient(125deg, transparent 8%, rgb(var(--backdrop-shade) / calc(0.14 * var(--backdrop-strength, 1))) 28%, transparent 48%);
-  --backdrop-deep-shade: 23 17 11;
+  --backdrop-deep-shade: 255 240 200;
   --backdrop-deep:
     radial-gradient(ellipse 55% 95% at 100% 0%, rgb(var(--backdrop-deep-shade) / 0.12) 0%, rgb(var(--backdrop-deep-shade) / 0.03) 60%, transparent 100%),
     linear-gradient(125deg, transparent 8%, rgb(var(--backdrop-deep-shade) / 0.06) 28%, transparent 48%);
 
-  --font-heading: "Instrument Serif", "Helvetica Neue", Helvetica, Arial, sans-serif;
-  --font-body: "Plus Jakarta Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-heading: "Fraunces", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-body: "Manrope", "Helvetica Neue", Helvetica, Arial, sans-serif;
   --font-label: "Inter", "Helvetica Neue", Helvetica, Arial, sans-serif;
   --heading-weight: 300;
   --heading-tracking: 0.01em;
@@ -136,14 +136,14 @@
     margin: 0;
     background: var(--backdrop-light) fixed, var(--background);
     color: var(--foreground);
-    font-family: "Plus Jakarta Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-family: "Manrope", "Helvetica Neue", Helvetica, Arial, sans-serif;
     font-weight: 400;
     letter-spacing: 0;
     min-height: 100vh;
   }
 
   h1, h2, h3, h4, h5, h6 {
-    font-family: "Instrument Serif", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-family: "Fraunces", "Helvetica Neue", Helvetica, Arial, sans-serif;
     font-weight: var(--heading-weight);
     letter-spacing: var(--heading-tracking);
     line-height: var(--heading-leading);
