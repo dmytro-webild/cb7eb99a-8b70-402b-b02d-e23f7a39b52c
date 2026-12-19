@@ -1,4 +1,4 @@
-import HeroWordmarkDial from "@/components/sections/hero/HeroWordmarkDial";
+import MirrorStage from "@/components/showcase/MirrorStage";
 import VehicleInventoryShowcase from "@/components/sections/inventory/VehicleInventoryShowcase";
 import AboutBigTypeStack from "@/components/sections/about/AboutBigTypeStack";
 import MetricsMechanicalHeart from "@/components/sections/metrics/MetricsMechanicalHeart";
@@ -15,10 +15,10 @@ export default function HomePage() {
 
       <LoaderRingProgress />
 
-      <div id="hero" data-webild-section="HeroWordmarkDial" data-webild-section-id="HeroWordmarkDial-1" data-section="hero">
-        <HeroWordmarkDial
+      <div id="hero" data-webild-section="MirrorStage" data-webild-section-id="MirrorStage-1" data-section="hero">
+        <MirrorStage
           title="NART AUTO"
-          modelPose={{}}
+          modelSrc="https://storage.googleapis.com/webild/default/templates/sports-car-brand/911.glb"
           colorLabel="SELECTION"
           items={[
             {
@@ -35,9 +35,8 @@ export default function HomePage() {
             }
           ]}
           modelLabel="DEALERSHIP"
-          model="MULTI-CAR FLEET"
-          introDelay={2.6}
-          media="model"
+          modelText="MULTI-CAR FLEET"
+          glow="#ffffff"
         />
       </div>
 
