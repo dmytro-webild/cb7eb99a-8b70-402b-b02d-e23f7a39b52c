@@ -1,5 +1,5 @@
 import HeroWordmarkDial from "@/components/sections/hero/HeroWordmarkDial";
-import VehicleInventoryShowcase from "@/components/sections/inventory/VehicleInventoryShowcase";
+import CarSaleHistory from "@/components/sections/history/CarSaleHistory";
 import AboutBigTypeStack from "@/components/sections/about/AboutBigTypeStack";
 import MetricsMechanicalHeart from "@/components/sections/metrics/MetricsMechanicalHeart";
 import TestimonialAxisCounter from "@/components/sections/testimonial/TestimonialAxisCounter";
@@ -34,36 +34,32 @@ export default function HomePage() {
             }
           ]}
           modelLabel="DEALERSHIP"
-          model="MULTI-CAR FLEET"
+          model="LUXURY CAR SALES"
           media="none"
         />
       </div>
 
-      <div id="inventory" data-webild-section="VehicleInventoryShowcase" data-webild-section-id="VehicleInventoryShowcase-1" data-section="inventory">
-        <VehicleInventoryShowcase
-          label="DEALER FLEET"
-          title="FLEET LINEUP & SOURCING"
-          subtitle="NART Auto procures, manages, and delivers custom luxury dealer fleets on demand. We do not publish static inventory—every vehicle is acquired and tailored to your exact specification."
-        />
+      <div id="history" data-webild-section="CarSaleHistory" data-webild-section-id="CarSaleHistory-1" data-section="history">
+        <CarSaleHistory />
       </div>
 
       <div id="editions" data-webild-section="AboutBigTypeStack" data-webild-section-id="AboutBigTypeStack-1" data-section="editions">
         <AboutBigTypeStack
-          title="DEALERSHIP"
+          title="SALES & ACQUISITION"
           lines={[
-            "multi-car",
-            "fleet",
-            "procurement",
+            "luxury",
+            "car",
+            "sales",
             "showroom"
           ]}
           items={[
             {
-              title: "On-Demand Fleet Procurement",
-              description: "Custom procurement of premier executive fleets and luxury vehicles across top automotive brands including BMW, Mercedes-Benz, Porsche, Range Rover, Bentley, and Aston Martin."
+              title: "Concierge Luxury Car Sales",
+              description: "Seamless sales and custom acquisition of premier executive motorcars and exotics across top automotive brands including Porsche, Mercedes-AMG, BMW, Range Rover, Bentley, and Ferrari."
             },
             {
-              title: "White-Glove Concierge Fleet Service",
-              description: "Comprehensive multi-point inspections, nationwide enclosed transport, competitive fleet financing, and bespoke vehicle sourcing for discerning clients."
+              title: "White-Glove Delivery & Provenance",
+              description: "Comprehensive 150-point inspections, documented sales history ledgers, nationwide enclosed transport, and competitive luxury auto financing."
             }
           ]}
           model={{
@@ -72,21 +68,21 @@ export default function HomePage() {
           }}
           media="image"
           productImageSrc="https://img.b2bpic.net/free-photo/medium-shot-two-women-looking-clipboard_23-2148266131.jpg"
-          productImageAlt="Sales team reviewing fleet procurement specs"
+          productImageAlt="Sales team reviewing vehicle provenance and sales history"
         />
       </div>
 
       <div id="metrics" data-webild-section="MetricsMechanicalHeart" data-webild-section-id="MetricsMechanicalHeart-1" data-section="metrics" data-scene>
         <MetricsMechanicalHeart
-          titleMuted="FLEET"
+          titleMuted="SALES"
           title="EXCELLENCE"
           items={[
             {
-              label: "Bespoke Fleet Selection",
-              value: "Executive sedans, exotic supercars, and luxury SUVs procured on demand."
+              label: "Bespoke Car Selection",
+              value: "Executive sedans, exotic supercars, and luxury SUVs sourced and sold."
             },
             {
-              label: "Nationwide Transport",
+              label: "Nationwide Delivery",
               value: "Enclosed and fully insured vehicle transport right to your door."
             }
           ]}
@@ -103,22 +99,22 @@ export default function HomePage() {
         <TestimonialAxisCounter
           items={[
             {
-              quote: "NART Auto sourced our executive fleet with incredible efficiency. Their multi-brand dealer network delivered the exact specs we required.",
+              quote: "NART Auto handled the purchase of our Porsche GT3 RS with incredible precision. Full sale history transparency and white-glove delivery.",
               name: "Jonathan Miller",
-              role: "Corporate Fleet Director"
+              role: "Private Collector"
             },
             {
-              quote: "Ordering our custom luxury SUV fleet was completely seamless. Delivered right to our venue in enclosed transport.",
+              quote: "Acquiring our luxury SUV through NART was completely seamless. The vehicle arrived in pristine condition via enclosed transport.",
               name: "Tyler Foster",
               role: "Verified Client"
             },
             {
-              quote: "The multi-point inspection and transparent fleet pricing make NART the premier dealership for bespoke executive car procurement.",
+              quote: "The 150-point inspection and transparent sale pricing make NART the premier dealership for luxury vehicle procurement.",
               name: "Grace Shaw",
               role: "Private Collector"
             },
             {
-              quote: "Phenomenal concierge service. Their team located two limited-production GT specs that no local dealer could find.",
+              quote: "Phenomenal concierge service. Their team located a rare GT spec with full documented provenance.",
               name: "Jacob Fletcher",
               role: "Enthusiast & Collector"
             }
@@ -129,23 +125,23 @@ export default function HomePage() {
 
       <div id="faq" data-webild-section="FaqTrackedRows" data-webild-section-id="FaqTrackedRows-1" data-section="faq">
         <FaqTrackedRows
-          title="DEALERSHIP FAQ"
+          title="SALES FAQ"
           items={[
             {
-              question: "Do you maintain a public inventory of vehicles in stock?",
-              answer: "No, we operate on an on-demand fleet procurement model. Instead of publishing static inventory, we source, inspect, and deliver custom vehicle configurations tailored specifically to your order."
+              question: "How can I view your car sale history and sold records?",
+              answer: "Our Car Sale History section showcases recently sold vehicles with verified provenance, specifications, and delivery locations. Contact our concierge to inquire about similar upcoming models."
             },
             {
-              question: "What car brands can you procure for luxury fleets?",
-              answer: "We curate and source multi-brand executive and exotic fleets from premier manufacturers including BMW, Mercedes-AMG, Porsche, Land Rover, Audi, Bentley, and Aston Martin."
+              question: "What car brands do you specialize in selling?",
+              answer: "We curate and sell premier motorcars from leading brands including Porsche, Mercedes-AMG, BMW M, Land Rover, Ferrari, Audi RS, Bentley, and Aston Martin."
             },
             {
-              question: "Do you offer vehicle financing and trade-ins for fleet purchases?",
-              answer: "Yes, we work with top-tier financial institutions to provide flexible commercial leasing, competitive financing options, and valuation for trade-in vehicles."
+              question: "Do you offer vehicle financing and trade-ins?",
+              answer: "Yes, we partner with top financial institutions to provide competitive financing, tailored leasing, and trade-in valuations for your existing luxury vehicle."
             },
             {
               question: "How does nationwide delivery work?",
-              answer: "We arrange enclosed, fully insured door-to-door transport for every vehicle in your fleet anywhere across the United States."
+              answer: "We arrange enclosed, fully insured door-to-door transport for every vehicle sold, delivering directly to your home or office anywhere across the United States."
             }
           ]}
           media="image"
@@ -178,9 +174,9 @@ export default function HomePage() {
           ]}
           nameLabel="Full Name"
           emailLabel="Email Address"
-          messageLabel="Dealer Fleet & Sourcing Inquiry"
+          messageLabel="Car Sale & History Inquiry"
           submitText="Send Inquiry"
-          successText="Thank you. Our luxury fleet advisor will contact you shortly."
+          successText="Thank you. Our luxury auto advisor will contact you shortly."
           sendingText="Sending..."
           errorText="Unable to send. Please try again."
         />
