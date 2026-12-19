@@ -8,6 +8,7 @@ import ContactAnchorDetails from "@/components/sections/contact/ContactAnchorDet
 import ScrollToneBackdrop from "@/components/kit/ScrollToneBackdrop";
 import ModelStage from "@/components/kit/ModelStage";
 import LoaderRingProgress from "@/components/loaders/LoaderRingProgress";
+import Bmw740 from "@/components/models/Bmw740";
 
 export default function HomePage() {
   return (
@@ -17,8 +18,8 @@ export default function HomePage() {
       />
 
       <ModelStage
-        src="https://storage.googleapis.com/webild/default/models/supercar/model.a5a995cd30bf.glb"
-        scale={3.7}
+        model={<Bmw740 />}
+        size={2.4}
       />
 
       <LoaderRingProgress
@@ -27,76 +28,66 @@ export default function HomePage() {
 
       <div id="hero" data-webild-section="HeroWordmarkDial" data-webild-section-id="HeroWordmarkDial-1" data-section="hero">
         <HeroWordmarkDial
-          title="GT 911"
+          title="BMW 740"
           modelPose={{}}
           colorLabel="Finish"
           items={[
             {
-              name: "Nero Daytona"
+              name: "Oxide Grey Metallic"
             }
           ]}
           modelLabel="Series"
-          model="GT-600"
+          model="2025 MODEL"
           introDelay={2.6}
           media="model"
-          productImageAlt="Interior dashboard of a luxury performance sport car"
+          productImageAlt="2025 BMW 740i luxury executive sedan"
         />
       </div>
 
       <div id="parts" data-webild-section="ProductPartsLedger" data-webild-section-id="ProductPartsLedger-1" data-section="parts">
         <ProductPartsLedger
-          label="Models"
-          title="V-GT"
+          label="2025 Specs"
+          title="740i SEDAN"
           items={[
             {
               title: "Engine",
               type: "Powertrain",
-              value: "V8 Twin-T"
-            },
-            {
-              title: "Horsepower",
-              type: "Performance",
-              value: "720 HP"
-            },
-            {
-              title: "Top Speed",
-              type: "Performance",
-              value: "212 MPH"
-            },
-            {
-              title: "0-60 MPH",
-              type: "Performance",
-              value: "2.8 sec"
+              value: "TwinPower Turbo Inline-6"
             },
             {
               title: "Gearbox",
               type: "Drivetrain",
-              value: "8-Spd Dual"
+              value: "Sport Automatic"
             },
             {
               title: "Interior",
               type: "Cabin",
-              value: "Full Nappa"
+              value: "Merino Leather"
             },
             {
               title: "Wheels",
               type: "Exterior",
-              value: "21in Alloy"
+              value: "M Alloy Wheels"
             },
             {
-              title: "Braking",
-              type: "Chassis",
-              value: "Carbon"
+              title: "Display",
+              type: "Tech",
+              value: "Curved Screen"
             },
             {
-              title: "Exhaust",
-              type: "Powertrain",
-              value: "Titanium"
+              title: "Audio",
+              type: "Cabin",
+              value: "Bowers & Wilkins"
             },
             {
               title: "Suspension",
               type: "Chassis",
-              value: "Adaptive"
+              value: "Adaptive Air"
+            },
+            {
+              title: "Drivetrain",
+              type: "Performance",
+              value: "xDrive All-Wheel"
             }
           ]}
           model={{
