@@ -18,7 +18,7 @@ type HeroWordmarkDialProps = {
   modelLabel?: string;
   model?: string;
   introDelay?: number;
-  media?: "model" | "image";
+  media?: "model" | "image" | "none";
   productImageSrc?: string;
   productImageAlt?: string;
   ariaLabel?: string;
@@ -155,13 +155,13 @@ const HeroWordmarkDial = ({
           aria-hidden="true"
           className="pointer-events-none absolute left-1/2 top-1/2 z-20 aspect-[5/8] h-[calc(var(--dial)*0.52)] -translate-x-1/2 -translate-y-1/2 lg:h-[calc(var(--dial)*0.66)] [[data-model-shape=long]_&]:top-[calc(50%+3.25rem)] [[data-model-shape=long]_&]:aspect-[2/1] [[data-model-shape=long]_&]:h-auto [[data-model-shape=long]_&]:w-[88vw] lg:[[data-model-shape=long]_&]:top-1/2 lg:[[data-model-shape=long]_&]:aspect-[5/8] lg:[[data-model-shape=long]_&]:h-[calc(var(--dial)*0.66)] lg:[[data-model-shape=long]_&]:w-auto"
         />
-      ) : (
+      ) : media === "image" && productImageSrc ? (
         <WatchProductPhoto
           imageSrc={productImageSrc}
           imageAlt={productImageAlt}
           className="pointer-events-none absolute left-1/2 top-1/2 z-20 aspect-[5/8] h-[calc(var(--dial)*0.52)] w-auto -translate-x-1/2 -translate-y-1/2 rounded-none lg:h-[calc(var(--dial)*0.66)]"
         />
-      )}
+      ) : null}
 
       <motion.div
         initial={reduce ? false : { opacity: 0 }}
