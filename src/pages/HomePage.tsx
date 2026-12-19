@@ -6,25 +6,14 @@ import TestimonialAxisCounter from "@/components/sections/testimonial/Testimonia
 import FaqTrackedRows from "@/components/sections/faq/FaqTrackedRows";
 import ContactAnchorDetails from "@/components/sections/contact/ContactAnchorDetails";
 import ScrollToneBackdrop from "@/components/kit/ScrollToneBackdrop";
-import ModelStage from "@/components/kit/ModelStage";
 import LoaderRingProgress from "@/components/loaders/LoaderRingProgress";
-import Bmw740 from "@/components/models/Bmw740";
 
 export default function HomePage() {
   return (
     <>
-      <ScrollToneBackdrop
+      <ScrollToneBackdrop />
 
-      />
-
-      <ModelStage
-        model={<Bmw740 />}
-        size={2.4}
-      />
-
-      <LoaderRingProgress
-
-      />
+      <LoaderRingProgress />
 
       <div id="hero" data-webild-section="HeroWordmarkDial" data-webild-section-id="HeroWordmarkDial-1" data-section="hero">
         <HeroWordmarkDial
@@ -39,8 +28,9 @@ export default function HomePage() {
           modelLabel="Series"
           model="2025 MODEL"
           introDelay={2.6}
-          media="model"
-          productImageAlt="2025 BMW 740i luxury executive sedan"
+          media="image"
+          productImageSrc="https://img.b2bpic.net/free-photo/young-man-sitting-car-car-showroom_1303-15130.jpg"
+          productImageAlt="Young man sitting in car in a car showroom"
         />
       </div>
 
@@ -95,9 +85,9 @@ export default function HomePage() {
             ry: 380,
             scale: 0.75
           }}
-          media="model"
-          productImageSrc="https://img.b2bpic.net/free-photo/silver-luxury-sedan-parked-port_114579-5199.jpg"
-          productImageAlt="A silver luxury sedan parked in the port."
+          media="image"
+          productImageSrc="https://img.b2bpic.net/free-photo/white-car-garage_417767-505.jpg"
+          productImageAlt="White car in the garage"
         />
       </div>
 
@@ -124,9 +114,9 @@ export default function HomePage() {
             rx: -27,
             ry: 396
           }}
-          media="model"
-          productImageSrc="https://img.b2bpic.net/free-photo/driver-pov-motion-blur-road-sunset-through-windshield_169016-68682.jpg"
-          productImageAlt="Driver pov motion blur road sunset through windshield"
+          media="image"
+          productImageSrc="https://img.b2bpic.net/free-photo/car-is-driving-road-night-forest_169016-28483.jpg"
+          productImageAlt="The car is driving on the road at night in the forest"
         />
       </div>
 
@@ -171,8 +161,8 @@ export default function HomePage() {
             }
           ]}
           media="image"
-          productImageSrc="https://img.b2bpic.net/free-photo/view-3d-car-interior_23-2151138892.jpg"
-          productImageAlt="View of 3d car interior"
+          productImageSrc="https://img.b2bpic.net/free-photo/woman-driving-car-touchscreen-map-display-modern-vehicle-interior_169016-68740.jpg"
+          productImageAlt="Woman driving car touchscreen map display modern vehicle interior"
         />
       </div>
 
